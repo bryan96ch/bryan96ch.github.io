@@ -75,7 +75,7 @@ const ORGANIZACION = [
             ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Sistema contable', 'url' => URL_SITIO . 'sistema-contable']],
             ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Software para consultorios médicos', 'url' => URL_SITIO . 'software-para-consultorios-medicos']],
             ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Software para servicio técnico y talleres', 'url' => URL_SITIO . 'software-para-servicio-tecnico']],
-            ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Automatización de procesos']],
+            ['@type' => 'Offer', 'itemOffered' => ['@type' => 'Service', 'name' => 'Automatización de procesos', 'url' => URL_SITIO . 'automatizacion-de-procesos']],
         ],
     ],
 ];
@@ -130,6 +130,21 @@ const PAGINAS = [
             'publico' => 'Empresas de servicio técnico y talleres en Ecuador, con técnicos a domicilio o en el local',
         ],
     ],
+    'automatizacion-de-procesos.html' => [
+        'ruta' => 'automatizacion-de-procesos', 'tipo' => 'WebPage',
+        'servicio' => [
+            'nombre' => 'Automatización de procesos',
+            'descripcion' => 'Flujos que hacen solas las tareas repetitivas de un negocio —recordatorios, avisos y datos que pasan entre herramientas— con Make, n8n u otras plataformas. Se cotiza por proyecto.',
+            'publico' => 'Negocios en Ecuador con tareas que se repiten entre varias herramientas',
+        ],
+    ],
+    'sobre-sysdevup.html' => ['ruta' => 'sobre-sysdevup', 'tipo' => 'AboutPage'],
+    'guias.html' => ['ruta' => 'guias', 'tipo' => 'CollectionPage', 'lista' => true],
+    'guia-facturacion-electronica-ecuador.html' => ['ruta' => 'guia-facturacion-electronica-ecuador', 'tipo' => 'WebPage', 'articulo' => '2026-11-30'],
+    'guia-comprobantes-electronicos-sri.html' => ['ruta' => 'guia-comprobantes-electronicos-sri', 'tipo' => 'WebPage', 'articulo' => '2026-11-30'],
+    'guia-facturacion-electronica-rimpe.html' => ['ruta' => 'guia-facturacion-electronica-rimpe', 'tipo' => 'WebPage', 'articulo' => '2026-11-30'],
+    'guia-como-elegir-sistema-de-facturacion.html' => ['ruta' => 'guia-como-elegir-sistema-de-facturacion', 'tipo' => 'WebPage', 'articulo' => '2026-11-30'],
+    'guia-control-de-inventario.html' => ['ruta' => 'guia-control-de-inventario', 'tipo' => 'WebPage', 'articulo' => '2026-11-30'],
     'politica-de-privacidad.html' => ['ruta' => 'politica-de-privacidad', 'tipo' => 'WebPage'],
     'terminos-y-condiciones.html' => ['ruta' => 'terminos-y-condiciones', 'tipo' => 'WebPage'],
 ];
@@ -206,7 +221,15 @@ function generar(string $archivo, array $cfg, string $html, string $fecha, array
     preg_match('#<title>(.*?)</title>#s', $html, $t);
     preg_match('#<meta name="description" content="([^"]*)"#', $html, $d);
     preg_match('#<meta property="og:image" content="([^"]*)"#', $html, $img);
-    preg_match('#<nav class="migas"[^>]*>.*?<span aria-current="page">(.*?)</span>#s', $html, $miga);
+    preg_match('#<nav class="migas"[^>]*>(.*?)<span aria-current="page">(.*?)</span>#s', $html, $miga);
+    $migas = [];
+    if (!empty($miga[2])) {
+        preg_match_all('#<a href="([^"]*)">(.*?)</a>#s', $miga[1], $enlaces, PREG_SET_ORDER);
+        foreach ($enlaces as $e) {
+            $migas[] = [texto($e[2]), URL_SITIO . (in_array($e[1], ['./', '/', ''], true) ? '' : ltrim($e[1], '/'))];
+        }
+        $migas[] = [texto($miga[2]), $url];
+    }
 
     $pagina = [
         '@type' => $cfg['tipo'],
@@ -244,26 +267,70 @@ function generar(string $archivo, array $cfg, string $html, string $fecha, array
             $producto = ordenar($producto, ['@type', '@id', 'additionalType', 'name', 'description', 'category', 'brand', 'manufacturer', 'audience', 'image', 'url', 'offers']);
             $pagina['mainEntity'] = ['@id' => $url . '#producto'];
         }
+    } elseif (isset($cfg['servicio'])) {
+        $principal = [
+            '@type' => 'Service',
+            '@id' => $url . '#servicio',
+            'name' => $cfg['servicio']['nombre'],
+            'serviceType' => $cfg['servicio']['nombre'],
+            'description' => $cfg['servicio']['descripcion'],
+            'provider' => ['@id' => ID_ORG],
+            'areaServed' => ['@type' => 'Country', 'name' => 'Ecuador'],
+            'audience' => ['@type' => 'BusinessAudience', 'audienceType' => $cfg['servicio']['publico']],
+            'url' => $url,
+        ];
+        $pagina['mainEntity'] = ['@id' => $url . '#servicio'];
+    } elseif (isset($cfg['articulo'])) {
+        preg_match('#<h1>(.*?)</h1>#s', $html, $h1);
+        $principal = [
+            '@type' => 'Article',
+            '@id' => $url . '#articulo',
+            'headline' => texto($h1[1] ?? ''),
+            'description' => $pagina['description'],
+            'inLanguage' => 'es-EC',
+            'author' => ['@id' => ID_ORG],
+            'publisher' => ['@id' => ID_ORG],
+            'datePublished' => $cfg['articulo'],
+            'dateModified' => $fecha,
+            'mainEntityOfPage' => ['@id' => $url . '#pagina'],
+        ];
+        if (!empty($img[1])) {
+            $principal['image'] = $img[1];
+        }
+        $pagina['mainEntity'] = ['@id' => $url . '#articulo'];
+    } elseif (!empty($cfg['lista'])) {
+        preg_match_all('#<h2><a href="([^"]+)">(.*?)</a></h2>#s', $html, $items, PREG_SET_ORDER);
+        $principal = [
+            '@type' => 'ItemList',
+            '@id' => $url . '#lista',
+            'itemListElement' => array_map(fn($i, $n) => [
+                '@type' => 'ListItem', 'position' => $n + 1, 'name' => texto($i[2]), 'url' => URL_SITIO . $i[1],
+            ], $items, array_keys($items)),
+        ];
+        $pagina['about'] = ['@id' => ID_ORG];
+        $pagina['mainEntity'] = ['@id' => $url . '#lista'];
     } else {
         $pagina['about'] = ['@id' => ID_ORG];
     }
 
-    if (!empty($miga[1])) {
+    if ($migas) {
         $pagina['breadcrumb'] = ['@id' => $url . '#migas'];
     }
     $grafo[] = $pagina;
     if (isset($producto)) {
         $grafo[] = $producto;
     }
+    if (isset($principal)) {
+        $grafo[] = $principal;
+    }
 
-    if (!empty($miga[1])) {
+    if ($migas) {
         $grafo[] = [
             '@type' => 'BreadcrumbList',
             '@id' => $url . '#migas',
-            'itemListElement' => [
-                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Inicio', 'item' => URL_SITIO],
-                ['@type' => 'ListItem', 'position' => 2, 'name' => texto($miga[1]), 'item' => $url],
-            ],
+            'itemListElement' => array_map(fn($m, $n) => [
+                '@type' => 'ListItem', 'position' => $n + 1, 'name' => $m[0], 'item' => $m[1],
+            ], $migas, array_keys($migas)),
         ];
     }
 

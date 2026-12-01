@@ -32,6 +32,9 @@ colors:
   st: "#9b7bff"
   st-texto: "#6744c4"
   st-tinte: "#efe9fd"
+  aut: "#e0559a"
+  aut-texto: "#b02a6f"
+  aut-tinte: "#fbe6f1"
 typography:
   display:
     fontFamily: "Barlow, system-ui, sans-serif"
@@ -228,10 +231,11 @@ Los cuatro colores de línea de los módulos. Cada uno se usa en tres registros 
 - **Ámbar contabilidad** (`con`, texto `con-texto`, tinte `con-tinte`).
 - **Coral consultorios** (`cli`, texto `cli-texto`, tinte `cli-tinte`).
 - **Violeta servicio técnico** (`st`, texto `st-texto`, tinte `st-tinte`).
+- **Magenta automatización** (`aut`, texto `aut-texto`, tinte `aut-tinte`): solo en la página de automatización de procesos, que es un servicio y no un módulo del sistema. Por eso no tiene estación en el mapa del inicio, y el bloque «¿Tareas que repites…?» del inicio sigue siendo un contenedor de contorno, sin tinte.
 
 El registro de **línea** (`fac`, `inv`…) va en trazos, bordes de estación, puntos y el resplandor de la portada; tiene el brillo necesario sobre marino y no se usa como color de texto sobre blanco. El registro de **texto** (`*-texto`) es la versión oscurecida que sí lee sobre claro: precios de las tarjetas, enlaces «Ver», íconos y enlaces de los avisos, el ícono de las preguntas, la cabecera «Con SysDevUp», el borde y la pestaña del plan recomendado. El **tinte** (`*-tinte`) es el fondo de la tarjeta del módulo, de los avisos y el hover del botón claro.
 
-En una página, los tres registros llegan como variables de página: `--c` (línea), `--ct` (texto) y `--tinte`, puestas por la clase del `body`. Todo componente de producto los lee de ahí y no nombra un módulo; así la misma pieza sirve en las cinco páginas. Las páginas legales usan `c-fac`.
+En una página, los tres registros llegan como variables de página: `--c` (línea), `--ct` (texto) y `--tinte`, puestas por la clase del `body`. Todo componente de producto los lee de ahí y no nombra un módulo; así la misma pieza sirve en las cinco páginas. Las páginas legales, «Sobre SysDevUp», el índice de guías y las guías de facturación usan `c-fac`; la guía de inventario, `c-inv`; la de automatización, `c-aut`.
 
 ### Neutral
 - **Tinta** (`tinta`): texto de cuerpo y titulares sobre claro.
@@ -294,6 +298,8 @@ Contenedor de hasta 1200px con márgenes laterales fluidos (`margen`). Las secci
 La primera pantalla es una grilla 7/5: texto a la izquierda, mapa o dibujo a la derecha. En el inicio: titular, precio, bajada y acciones junto al mapa SVG. En un producto: migas, nombre con el precio, bajada, WhatsApp y «Ver los planes», junto al dibujo del producto (hasta 420px). Debajo, separada por un filete blanco al 12 %, una fila de cuatro garantías con ícono de trazo; en producto son las cuatro razones concretas de ese producto.
 
 **El inicio.** Los módulos se ordenan como el mapa: la tarjeta de facturación a la izquierda, más grande y pegajosa (sticky a 6.5rem), y las otras cuatro apiladas a la derecha como ramales. Un tronco azul vertical recorre el hueco entre columnas (`hueco`) y cada ramal llega a su tarjeta con un tramo horizontal del color de su línea, a la altura del eje del título. Los pasos de «Cómo empezar» son tres estaciones numeradas sobre una línea azul horizontal; en celular la línea pasa a vertical a la izquierda.
+
+**La página de automatización** sigue el mismo esqueleto con su magenta: portada con dibujo y garantías, «En pocas palabras», un antes y después de ejemplos (rotulado «Hoy / Automatizado»), «Cómo trabajamos» con los tres pasos numerados en lugar de los planes (la `.ruta` toma `--c`; en el inicio, sin clase en el `body`, sigue azul), preguntas en blanco y el cierre. No tiene precio en el h1.
 
 **Una página de producto** sigue siempre este orden: portada con resplandor y garantías; «En pocas palabras» (blanco, con la caja del tinte); antes y después (blanco); «Todo lo que incluye» (`claro`); planes (blanco), con sus avisos; preguntas frecuentes (`claro`); cierre marino. Cada sección es la misma pieza en las cinco páginas, coloreada por `--c`, `--ct` y `--tinte`.
 - El **antes y después** es una tabla de tres columnas (`1fr 88px 1fr`): «hoy» a la izquierda en `tinta-suave`, un tramo de línea al centro y «con SysDevUp» a la derecha en `tinta` a 500, con su condición en letra chica debajo. En celular pasa a dos columnas: una línea vertical de 7px a la izquierda que termina en estación, y cada lado con su etiqueta visible.
@@ -384,7 +390,9 @@ Tarjetas blancas de contorno, para comparar sin adornos.
 ### Navigation
 - **Cabecera:** pegajosa, fondo marino, 4.75rem de alto, logo blanco a 54px a la izquierda (46px en ≤480px). Idéntica en todas las páginas.
 - **Enlaces:** blancos a 500, en píldora transparente que se aclara (blanco al 10 %) en hover o abierta. «Acceder al sistema» va en `sobre-oscuro` porque es para quien ya es cliente. Cierra con el botón claro chico de WhatsApp.
-- **Productos:** un `details` nativo que abre un panel blanco de 22px de radio con una fila por módulo: punto de estación, nombre a 600, descripción en `tinta-suave` y precio tabular a la derecha. Se cierra con Escape, clic fuera o al salir el foco.
+- **Productos:** un `details` nativo que abre un panel blanco de 22px de radio con una fila por módulo: punto de estación, nombre a 600, descripción en `tinta-suave` y precio tabular a la derecha. La última fila es automatización de procesos, con «a cotizar» en el lugar del precio. Se cierra con Escape, clic fuera o al salir el foco.
+- **Guías:** enlace propio en la cabecera, entre «Cómo empezar» y «Acceder al sistema», y en el panel móvil.
+- **Anclas:** `html` lleva `scroll-padding-top: 5.75rem`, para que la cabecera pegajosa no tape el título al que lleva un `#ancla` (`#planes`, `#contacto`…).
 - **Móvil (≤960px):** hamburguesa de 48px y radio 14px en un `details`; el panel baja sobre marino, con la misma lista de productos (y sus precios) en una tarjeta blanca de 20px, los demás enlaces en blanco y el botón de WhatsApp.
 - **Migas:** dibujadas como una ruta corta sobre la portada: «Inicio» como estación azul, un tramo de 44px que pasa de `fac` al color de la página, y la página actual como estación de su color. Texto a 0.95rem; «Inicio» blanco a 500, la página en `sobre-oscuro`.
 
@@ -403,7 +411,15 @@ Lista ordenada de filas entre filetes `borde`. Cada fila: lo que el cliente hace
 **En grupos**, cuando el producto se usa de dos maneras (Servicio Técnico: a domicilio y en el taller): cada grupo lleva un título `h3.ad-grupo` —1.4rem a 600, precedido de un punto de estación de 16/4px del color del módulo— y su propia cabecera «Hoy / Con SysDevUp» y su lista. Entre una lista y el título siguiente, `clamp(2.5rem,5vw,3.5rem)` de aire. La bajada de la sección nombra las dos maneras.
 
 ### Portada legal y texto legal
-Banda marino compacta con migas y h1, sin resplandor. El texto va en una columna de secciones con h2 a tamaño título y filete `borde` entre ellas; las viñetas de lista son estaciones de 11px en `--ct`, no puntos sólidos.
+Banda marino compacta con migas y h1, sin resplandor. El texto va en una columna de secciones con h2 a tamaño título y filete `borde` entre ellas; las viñetas de lista son estaciones de 11px en `--ct`, no puntos sólidos. Las listas numeradas (`ol`) son estaciones de 24px con su número a 700 en marino, la versión chica del paso numerado.
+
+La misma columna (`.legal`) sirve para «Sobre SysDevUp» —con bajada en la portada y el cierre marino al final— y para el índice de guías, donde cada sección es una guía: h2 con enlace, resumen y «Leer la guía» como enlace con flecha.
+
+### Guías
+Portada legal con migas de tres estaciones (Inicio, Guías, la guía), h1, bajada y una línea `guia-datos` en `sobre-oscuro` con la fecha de actualización y «Por el equipo de SysDevUp». Debajo, la caja «En pocas palabras»; luego el artículo en la columna `.legal`, que termina con «Fuentes» (enlaces oficiales) y el aviso de que la guía explica lo general; un aviso con el producto relacionado; preguntas frecuentes (`claro`) y el cierre marino. Las guías no llevan precios, para que un cambio de plan no las deje desactualizadas.
+
+### Tablas
+Para datos que se comparan (la clave de acceso, el kárdex, la lista para elegir un sistema). Van dentro de `tabla-envoltura`, que se desplaza en horizontal si no cabe. Ancho completo, filetes `borde` entre filas, cabecera de columna en rótulo de mayúsculas espaciadas en `tinta-suave` sobre un filete de 2px, y la primera celda de cada fila (`th scope="row"`) a 600. En celular (≤720px) bajan a .92rem, con menos relleno, y la primera columna se puede partir.
 
 ### Cierre
 Banda marino centrada con costura redondeada arriba: h2 grande, una frase en `sobre-oscuro` y el botón claro de WhatsApp. Cierra todas las páginas de producto y el inicio. En las de producto, debajo del botón va «Pide una demostración por videollamada» como enlace con flecha blanco (1.6rem de aire arriba), con su propio mensaje de WhatsApp: es la acción secundaria, nunca un segundo botón.

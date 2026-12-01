@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cómo funciona la facturación electrónica del SRI: la firma electrónica, la clave de acceso de 49 dígitos, la autorización, el RIDE, el ambiente de pruebas y los plazos de envío y anulación.">
+    <meta property="og:title" content="Facturación electrónica en Ecuador: cómo funciona y qué necesitas">
+    <meta property="og:description" content="Cómo funciona la facturación electrónica del SRI: la firma electrónica, la clave de acceso de 49 dígitos, la autorización, el RIDE, el ambiente de pruebas y los plazos de envío y anulación.">
+    <meta property="og:image" content="https://sysdevup.com/media/img/compartir-facturacion-electronica.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="SysDevUp: facturación electrónica en Ecuador">
+    <meta property="og:url" content="https://sysdevup.com/guia-facturacion-electronica-ecuador">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="SysDevUp">
+    <meta property="og:locale" content="es_EC">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Facturación electrónica en Ecuador: cómo funciona y qué necesitas">
+    <meta name="twitter:description" content="Cómo funciona la facturación electrónica del SRI: la firma electrónica, la clave de acceso de 49 dígitos, la autorización, el RIDE, el ambiente de pruebas y los plazos de envío y anulación.">
+    <meta name="twitter:image" content="https://sysdevup.com/media/img/compartir-facturacion-electronica.jpg">
+    <link rel="icon" type="image/png" href="media/img/icono.png">
+    <title>Facturación electrónica en Ecuador: cómo funciona | SysDevUp</title>
+    <link rel="canonical" href="https://sysdevup.com/guia-facturacion-electronica-ecuador">
+    <meta name="theme-color" content="#071a33">
+    <link rel="preload" href="fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/sitio.css?1.0.3">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ProfessionalService",
+                "@id": "https://sysdevup.com/#organizacion",
+                "name": "SysDevUp",
+                "url": "https://sysdevup.com/",
+                "logo": "https://sysdevup.com/media/img/logo.png",
+                "image": "https://sysdevup.com/media/img/compartir-inicio.jpg",
+                "description": "Facturación electrónica, inventarios, contabilidad, software para consultorios y para servicio técnico, y automatización de procesos en Ecuador.",
+                "telephone": "+593999823447",
+                "email": "soporte@sysdevup.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Quito",
+                    "addressRegion": "Pichincha",
+                    "addressCountry": "EC"
+                },
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Ecuador"
+                },
+                "contactPoint": [
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "ventas",
+                        "telephone": "+593999823447",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    },
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "soporte técnico",
+                        "telephone": "+593999823447",
+                        "email": "soporte@sysdevup.com",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    }
+                ],
+                "sameAs": [
+                    "https://www.facebook.com/profile.php?id=61591653293172",
+                    "https://www.tiktok.com/@sysdevup"
+                ],
+                "knowsAbout": [
+                    "Facturación electrónica en Ecuador",
+                    "Control de inventarios para negocios",
+                    "Contabilidad para empresas obligadas a llevarla",
+                    "Software para empresas de servicio técnico y talleres",
+                    "Automatización de procesos",
+                    "Software para consultorios médicos"
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Servicios de SysDevUp",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Facturación electrónica",
+                                "url": "https://sysdevup.com/facturacion-electronica"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Control de inventarios",
+                                "url": "https://sysdevup.com/control-de-inventarios"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sistema contable",
+                                "url": "https://sysdevup.com/sistema-contable"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para consultorios médicos",
+                                "url": "https://sysdevup.com/software-para-consultorios-medicos"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para servicio técnico y talleres",
+                                "url": "https://sysdevup.com/software-para-servicio-tecnico"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Automatización de procesos",
+                                "url": "https://sysdevup.com/automatizacion-de-procesos"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://sysdevup.com/#sitio",
+                "url": "https://sysdevup.com/",
+                "name": "SysDevUp",
+                "inLanguage": "es-EC",
+                "publisher": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                }
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://sysdevup.com/guia-facturacion-electronica-ecuador#pagina",
+                "url": "https://sysdevup.com/guia-facturacion-electronica-ecuador",
+                "name": "Facturación electrónica en Ecuador: cómo funciona | SysDevUp",
+                "description": "Cómo funciona la facturación electrónica del SRI: la firma electrónica, la clave de acceso de 49 dígitos, la autorización, el RIDE, el ambiente de pruebas y los plazos de envío y anulación.",
+                "inLanguage": "es-EC",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/#sitio"
+                },
+                "primaryImageOfPage": {
+                    "@type": "ImageObject",
+                    "url": "https://sysdevup.com/media/img/compartir-facturacion-electronica.jpg"
+                },
+                "dateModified": "2026-11-30",
+                "mainEntity": {
+                    "@id": "https://sysdevup.com/guia-facturacion-electronica-ecuador#articulo"
+                },
+                "breadcrumb": {
+                    "@id": "https://sysdevup.com/guia-facturacion-electronica-ecuador#migas"
+                }
+            },
+            {
+                "@type": "Article",
+                "@id": "https://sysdevup.com/guia-facturacion-electronica-ecuador#articulo",
+                "headline": "Facturación electrónica en Ecuador: cómo funciona y qué necesitas",
+                "description": "Cómo funciona la facturación electrónica del SRI: la firma electrónica, la clave de acceso de 49 dígitos, la autorización, el RIDE, el ambiente de pruebas y los plazos de envío y anulación.",
+                "inLanguage": "es-EC",
+                "author": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                },
+                "publisher": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                },
+                "datePublished": "2026-11-30",
+                "dateModified": "2026-11-30",
+                "mainEntityOfPage": {
+                    "@id": "https://sysdevup.com/guia-facturacion-electronica-ecuador#pagina"
+                },
+                "image": "https://sysdevup.com/media/img/compartir-facturacion-electronica.jpg"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://sysdevup.com/guia-facturacion-electronica-ecuador#migas",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Inicio",
+                        "item": "https://sysdevup.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Guías",
+                        "item": "https://sysdevup.com/guias"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Facturación electrónica en Ecuador",
+                        "item": "https://sysdevup.com/guia-facturacion-electronica-ecuador"
+                    }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://sysdevup.com/guia-facturacion-electronica-ecuador#preguntas",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/guia-facturacion-electronica-ecuador#pagina"
+                },
+                "inLanguage": "es-EC",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "¿El PDF de la factura tiene validez?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. El RIDE, la representación impresa del comprobante electrónico, tiene validez tributaria y jurídica según la ficha técnica del SRI. Para comprobar que un comprobante esté autorizado, usa la consulta de validez de comprobantes del SRI."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué es la clave de acceso?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Un número de 49 dígitos que hace único al comprobante: lleva la fecha, el tipo, el RUC del emisor, el ambiente, la serie, el secuencial, un código numérico, el tipo de emisión y un dígito verificador. Lo genera el sistema del emisor y es también su número de autorización."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Lo que emito en el ambiente de pruebas vale?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. Lo autorizado en el ambiente de pruebas no tiene validez tributaria ni legal: sirve para ensayar. Solo vale lo autorizado en producción."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Hasta cuándo puedo anular una factura?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "En SRI en línea, hasta el día 7 del mes siguiente al de su emisión. Después, la corriges con una nota de crédito. Las facturas a consumidor final no se anulan desde 2026."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Necesito internet para facturar electrónicamente?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Aunque al esquema se le llame «offline», el comprobante se envía al SRI por internet y la autorización se consulta por internet."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body class="c-fac">
+    <a class="saltar" href="#contenido">Ir al contenido</a>
+    <header class="cabecera oscuro">
+        <div class="envoltura cabecera-in">
+            <a href="./" class="marca"><img src="media/img/logo-blanco.png" alt="SysDevUp, ir al inicio" width="284" height="186"></a>
+            <nav class="nav" aria-label="Principal">
+                <details class="productos">
+                    <summary>Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                    <div class="panel-productos">
+                        <ul class="lista-productos">
+                            <li><a class="producto-fila c-fac" href="facturacion-electronica"><span class="punto" aria-hidden="true"></span><span><strong>Facturación electrónica</strong><span>Facturas, retenciones y guías del SRI, con inventario</span></span><em>desde $19/año</em></a></li>
+                            <li><a class="producto-fila c-inv" href="control-de-inventarios"><span class="punto" aria-hidden="true"></span><span><strong>Control de inventarios</strong><span>Existencias por bodega, kárdex y compras</span></span><em>desde $0/año</em></a></li>
+                            <li><a class="producto-fila c-con" href="sistema-contable"><span class="punto" aria-hidden="true"></span><span><strong>Sistema contable</strong><span>Asientos que salen solos de tus facturas</span></span><em>$199/año</em></a></li>
+                            <li><a class="producto-fila c-cli" href="software-para-consultorios-medicos"><span class="punto" aria-hidden="true"></span><span><strong>Consultorios médicos</strong><span>Agenda, historia clínica, recetas y factura</span></span><em>desde $39,99/mes</em></a></li>
+                            <li><a class="producto-fila c-st" href="software-para-servicio-tecnico"><span class="punto" aria-hidden="true"></span><span><strong>Servicio técnico</strong><span>A domicilio o en tu taller, y la factura</span></span><em>desde $35/mes</em></a></li>
+                            <li><a class="producto-fila c-aut" href="automatizacion-de-procesos"><span class="punto" aria-hidden="true"></span><span><strong>Automatización de procesos</strong><span>Recordatorios, avisos y flujos entre tus herramientas</span></span><em>a cotizar</em></a></li>
+                        </ul>
+                    </div>
+                </details>
+                <a class="nav-enlace" href="./#como-empezar">Cómo empezar</a>
+                <a class="nav-enlace" href="guias">Guías</a>
+                <a class="nav-enlace nav-acceder" href="https://sistema.sysdevup.com/" target="_blank" rel="noopener noreferrer">Acceder al sistema</a>
+                <a class="boton boton-claro boton-chico" href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </nav>
+            <details class="menu-movil">
+                <summary aria-label="Menú"><svg class="icono-abrir" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icono-cerrar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
+                <div class="panel-movil">
+                    <ul class="lista-productos">
+                        <li><a class="producto-fila c-fac" href="facturacion-electronica"><span class="punto" aria-hidden="true"></span><span><strong>Facturación electrónica</strong><span>Con inventario incluido</span></span><em>desde $19/año</em></a></li>
+                        <li><a class="producto-fila c-inv" href="control-de-inventarios"><span class="punto" aria-hidden="true"></span><span><strong>Control de inventarios</strong><span>Bodegas, kárdex y compras</span></span><em>desde $0/año</em></a></li>
+                        <li><a class="producto-fila c-con" href="sistema-contable"><span class="punto" aria-hidden="true"></span><span><strong>Sistema contable</strong><span>Asientos desde tus facturas</span></span><em>$199/año</em></a></li>
+                        <li><a class="producto-fila c-cli" href="software-para-consultorios-medicos"><span class="punto" aria-hidden="true"></span><span><strong>Consultorios médicos</strong><span>Agenda, historia y recetas</span></span><em>desde $39,99/mes</em></a></li>
+                        <li><a class="producto-fila c-st" href="software-para-servicio-tecnico"><span class="punto" aria-hidden="true"></span><span><strong>Servicio técnico</strong><span>A domicilio o en tu taller</span></span><em>desde $35/mes</em></a></li>
+                        <li><a class="producto-fila c-aut" href="automatizacion-de-procesos"><span class="punto" aria-hidden="true"></span><span><strong>Automatización de procesos</strong><span>Avisos y flujos entre herramientas</span></span><em>a cotizar</em></a></li>
+                    </ul>
+                    <div class="otros">
+                        <a href="./#como-empezar">Cómo empezar</a>
+                        <a href="guias">Guías</a>
+                        <a href="https://sistema.sysdevup.com/" target="_blank" rel="noopener noreferrer">Acceder al sistema</a>
+                        <a class="boton boton-claro" href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>
+                    </div>
+                </div>
+            </details>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="portada portada-legal oscuro">
+            <div class="envoltura">
+                <nav class="migas" aria-label="Migas de pan"><a href="./">Inicio</a><span aria-hidden="true">/</span><a href="guias">Guías</a><span aria-hidden="true">/</span><span aria-current="page">Facturación electrónica en Ecuador</span></nav>
+                <h1>Facturación electrónica en Ecuador: cómo funciona y qué necesitas</h1>
+                <p class="bajada">Qué es un comprobante electrónico, qué pasa desde que lo emites hasta que el SRI lo autoriza y qué necesitas para empezar.</p>
+                <p class="guia-datos">Actualizada el 30 de noviembre de 2026 · Por el equipo de SysDevUp</p>
+            </div>
+        </section>
+
+        <section class="seccion seccion-resumen" aria-labelledby="titulo-resumen">
+            <div class="envoltura">
+                <div class="resumen">
+                    <h2 id="titulo-resumen">En pocas palabras</h2>
+                    <dl>
+                        <div><dt>Qué es</dt><dd>Un comprobante de venta o de retención emitido como archivo XML con tu firma electrónica, que vale como documento una vez que el SRI lo autoriza.</dd></div>
+                        <div><dt>Qué necesitas</dt><dd>Una firma electrónica en archivo .p12, estar activo y al día en el SRI, la solicitud de emisión en SRI en línea y un sistema que genere y envíe tus comprobantes.</dd></div>
+                        <div><dt>Cómo se autoriza</dt><dd>El sistema arma el XML, lo firma, se lo envía al SRI y consulta la autorización. El número de autorización es la clave de acceso, de 49 dígitos.</dd></div>
+                        <div><dt>El PDF</dt><dd>El RIDE, la representación impresa del comprobante, tiene validez tributaria y jurídica.</dd></div>
+                        <div><dt>Plazos clave</dt><dd>Desde 2026 el comprobante se transmite al SRI al momento de generarlo, y una factura se anula en línea hasta el día 7 del mes siguiente.</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <div class="seccion">
+            <div class="envoltura">
+                <article class="legal">
+                    <section>
+                        <h2>Qué es un comprobante electrónico</h2>
+                        <p>Es un comprobante de venta, de retención o un documento complementario emitido como mensaje de datos: un archivo XML con la estructura que define el SRI y con tu firma electrónica dentro. Vale como documento una vez que el SRI lo autoriza, y solo lo autorizado en el ambiente de producción tiene validez tributaria.</p>
+                        <p>Lo que tu cliente suele mirar es el RIDE, la Representación Impresa del Documento Electrónico: el PDF del comprobante. Según la ficha técnica del SRI, el RIDE tiene validez tributaria y jurídica (Resolución NAC-DGERCGC18-00000233, de junio de 2018).</p>
+                    </section>
+                    <section>
+                        <h2>Qué necesitas para empezar</h2>
+                        <ul>
+                            <li><strong>Una firma electrónica.</strong> Es un certificado en archivo .p12 que compras en una entidad de certificación autorizada; el SRI publica el listado en su página de facturación electrónica.</li>
+                            <li><strong>Estar en regla con el SRI.</strong> Tu RUC activo, tus obligaciones al día y un convenio de débito registrado para pagar tus declaraciones.</li>
+                            <li><strong>La solicitud de emisión en SRI en línea.</strong> Se hace una vez por ambiente: primero en el de pruebas, que es obligatorio, y después en el de producción. Ahí eliges qué tipos de comprobante vas a emitir.</li>
+                            <li><strong>Un sistema que genere, firme y envíe los comprobantes.</strong> Puede ser el facturador gratuito del SRI o un sistema propio o de un proveedor.</li>
+                            <li><strong>Internet.</strong> Al esquema se le dice «offline», pero el envío al SRI es por internet.</li>
+                        </ul>
+                    </section>
+                    <section>
+                        <h2>Cómo funciona, paso a paso</h2>
+                        <ol>
+                            <li><strong>Generas el comprobante.</strong> El sistema arma el XML con los datos de la venta y le asigna su clave de acceso.</li>
+                            <li><strong>Se firma.</strong> El XML se firma con tu firma electrónica, en el formato XAdES-BES que pide el SRI.</li>
+                            <li><strong>Se envía al SRI.</strong> El servicio de recepción responde RECIBIDA o DEVUELTA. Si lo devuelve, dice por qué, y el comprobante se corrige antes de volver a enviarlo.</li>
+                            <li><strong>El SRI lo autoriza.</strong> La autorización se consulta aparte, con la clave de acceso, y la respuesta es autorizado o no autorizado. Según la ficha técnica, el SRI responde en un máximo de 24 horas desde que lo recibió.</li>
+                            <li><strong>Se entrega al cliente.</strong> El emisor tiene que enviarle el comprobante por correo electrónico, normalmente junto con su RIDE en PDF.</li>
+                        </ol>
+                        <p>Se le dice esquema «offline» porque la clave de acceso, que es también el número de autorización, la genera el sistema del emisor sin pedírsela antes al SRI.</p>
+                    </section>
+                    <section>
+                        <h2>La clave de acceso</h2>
+                        <p>Es un número de 49 dígitos que hace único a cada comprobante. Lo genera el sistema del emisor y es, a la vez, su número de autorización. Se compone así, en este orden:</p>
+                        <div class="tabla-envoltura"><table class="tabla">
+                            <thead><tr><th scope="col">Campo</th><th scope="col">Dígitos</th><th scope="col">Qué lleva</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">Fecha de emisión</th><td>8</td><td>Día, mes y año (ddmmaaaa)</td></tr>
+                                <tr><th scope="row">Tipo de comprobante</th><td>2</td><td>01 factura, 04 nota de crédito, 07 retención…</td></tr>
+                                <tr><th scope="row">RUC</th><td>13</td><td>El RUC del emisor</td></tr>
+                                <tr><th scope="row">Ambiente</th><td>1</td><td>1 pruebas, 2 producción</td></tr>
+                                <tr><th scope="row">Serie</th><td>6</td><td>Por ejemplo, 001001</td></tr>
+                                <tr><th scope="row">Secuencial</th><td>9</td><td>El número del comprobante</td></tr>
+                                <tr><th scope="row">Código numérico</th><td>8</td><td>Lo define el sistema del emisor</td></tr>
+                                <tr><th scope="row">Tipo de emisión</th><td>1</td><td>1, emisión normal</td></tr>
+                                <tr><th scope="row">Dígito verificador</th><td>1</td><td>Calculado con módulo 11 sobre los 48 anteriores</td></tr>
+                            </tbody>
+                        </table></div>
+                        <p>Como el ambiente va dentro de la clave, el comprobante número 53 de pruebas y el número 53 de producción tienen claves distintas.</p>
+                    </section>
+                    <section>
+                        <h2>Pruebas y producción</h2>
+                        <p>El SRI tiene dos ambientes. En el de pruebas se ensaya: lo que se autoriza ahí no tiene validez tributaria ni legal, y el SRI lo marca como emitido en el ambiente de pruebas. En el de producción, lo autorizado sí tiene validez tributaria. Cada ambiente se solicita por separado en SRI en línea, y el de pruebas es obligatorio antes de pasar a producción.</p>
+                    </section>
+                    <section>
+                        <h2>Plazos que conviene tener presentes</h2>
+                        <ul>
+                            <li><strong>Envío al SRI.</strong> Desde el 1 de enero de 2026 ya no existe el margen de hasta cuatro días hábiles: el comprobante se transmite al SRI al momento de generarlo (resoluciones NAC-DGERCGC25-00000014 y NAC-DGERCGC25-00000017).</li>
+                            <li><strong>Anulación.</strong> Una factura se anula en SRI en línea hasta el día 7 del mes siguiente al de su emisión; si ese día es feriado, hasta el siguiente día hábil. Después, solo se corrige con nota de crédito. Las retenciones y los documentos complementarios se anulan solo en línea, y la retención, la nota de crédito y la nota de débito necesitan que el receptor acepte la anulación dentro de 5 días hábiles.</li>
+                            <li><strong>Consumidor final.</strong> Una factura a consumidor final no puede pasar de USD 50; si pasa, hay que identificar al comprador. Y desde el 1 de enero de 2026, las facturas a consumidor final no se anulan una vez emitidas y transmitidas, ni se corrigen con nota de crédito.</li>
+                            <li><strong>Conservación.</strong> Los comprobantes que sustentan tus ingresos y gastos se conservan siete años, en papel o en archivo electrónico (Reglamento para la aplicación de la LRTI, arts. 37 y 38).</li>
+                        </ul>
+                    </section>
+                    <section>
+                        <h2>Si usas el sistema de un proveedor</h2>
+                        <p>Desde la Resolución NAC-DGERCGC26-00000027, cada comprobante emitido con el sistema de un tercero lleva en su información adicional el RUC de ese proveedor, en un campo llamado «RUC Proveedor». No tienes que hacer nada: lo pone el sistema.</p>
+                        <p>Para comprobar que un comprobante que recibes está autorizado, usa la <a href="https://srienlinea.sri.gob.ec/comprobantes-electronicos-internet/publico/validezComprobantes.jsf" target="_blank" rel="noopener noreferrer">consulta de validez de comprobantes</a> del SRI.</p>
+                    </section>
+                    <section>
+                        <h2>Fuentes</h2>
+                        <ul>
+                            <li><a href="https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/f8d9bb36-5632-4f96-b463-b9265b55338c/FICHA%20TE%cc%81CNICA%20COMPROBANTES%20ELECTRO%cc%81NICOS%20ESQUEMA%20OFFLINE%20Versio%cc%81n%202.34.pdf" target="_blank" rel="noopener noreferrer">Ficha técnica de comprobantes electrónicos, esquema offline, versión 2.34 (SRI)</a></li>
+                            <li><a href="https://www.sri.gob.ec/facturacion-electronica" target="_blank" rel="noopener noreferrer">Facturación electrónica, página del Servicio de Rentas Internas</a></li>
+                            <li><a href="https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar?id=137046a6-787c-47fb-a2d7-176595d292dc&amp;nombre=NAC-DGERCGC25-00000014.pdf" target="_blank" rel="noopener noreferrer">Resolución NAC-DGERCGC25-00000014, sobre anulación y transmisión de comprobantes</a></li>
+                            <li><a href="https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar?id=e98fc8a6-299e-4ea9-8de7-2f6c70dbb4f5&amp;nombre=NAC-DGERCGC25-00000017.pdf" target="_blank" rel="noopener noreferrer">Resolución NAC-DGERCGC25-00000017, que la reforma y fija su vigencia</a></li>
+                            <li>Reglamento para la aplicación de la Ley de Régimen Tributario Interno, arts. 37 y 38</li>
+                            <li><a href="https://srienlinea.sri.gob.ec/sri-en-linea/inicio/NAT" target="_blank" rel="noopener noreferrer">SRI en línea</a></li>
+                        </ul>
+                        <p class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.4"/></svg><span><strong>Esta guía explica lo general.</strong> La norma cambia: para tu caso, revisa lo vigente en el SRI o consulta con tu contador.</span></p>
+                    </section>
+                </article>
+                <p class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5h7"/></svg><span><strong>¿Buscas un sistema que lo haga por ti?</strong> La <a href="facturacion-electronica">facturación electrónica de SysDevUp</a> genera y firma tus comprobantes, los envía al SRI, los reintenta sola si no responde y le manda el PDF y el XML a tu cliente, con el inventario incluido.</span></p>
+            </div>
+        </div>
+
+        <section class="seccion claro" id="preguntas-frecuentes" aria-labelledby="titulo-preguntas">
+            <div class="envoltura">
+                <div class="seccion-cabeza">
+                    <h2 id="titulo-preguntas">Preguntas frecuentes</h2>
+                </div>
+                <div class="preguntas">
+                    <details><summary>¿El PDF de la factura tiene validez? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. El RIDE, la representación impresa del comprobante electrónico, tiene validez tributaria y jurídica según la ficha técnica del SRI. Para comprobar que un comprobante esté autorizado, usa la consulta de validez de comprobantes del SRI.</p></details>
+                    <details><summary>¿Qué es la clave de acceso? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Un número de 49 dígitos que hace único al comprobante: lleva la fecha, el tipo, el RUC del emisor, el ambiente, la serie, el secuencial, un código numérico, el tipo de emisión y un dígito verificador. Lo genera el sistema del emisor y es también su número de autorización.</p></details>
+                    <details><summary>¿Lo que emito en el ambiente de pruebas vale? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. Lo autorizado en el ambiente de pruebas no tiene validez tributaria ni legal: sirve para ensayar. Solo vale lo autorizado en producción.</p></details>
+                    <details><summary>¿Hasta cuándo puedo anular una factura? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>En SRI en línea, hasta el día 7 del mes siguiente al de su emisión. Después, la corriges con una nota de crédito. Las facturas a consumidor final no se anulan desde 2026.</p></details>
+                    <details><summary>¿Necesito internet para facturar electrónicamente? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. Aunque al esquema se le llame «offline», el comprobante se envía al SRI por internet y la autorización se consulta por internet.</p></details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cierre oscuro" aria-labelledby="titulo-cierre">
+            <div class="envoltura">
+                <h2 id="titulo-cierre">¿Empezamos con tu facturación electrónica?</h2>
+                <p>Cuéntanos cómo facturas hoy y te ayudamos a dejarlo listo, también si todavía no tienes firma.</p>
+                <a class="boton boton-claro" href="https://wa.me/+593999823447?text=Hola, leí la guía de facturación electrónica y quiero información. Vengo de la página web." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.1 4 4.1-1.07A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.2 15.03l-.28-.17-2.44.64.65-2.38-.18-.29A8.1 8.1 0 0 1 12.04 3.8zm-3.2 3.6c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.7 2.7 4.19 3.68 2.07.82 2.5.66 2.95.62.45-.04 1.44-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.69-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.47-.4-.41-.55-.41z"/></svg> Escríbenos por WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="envoltura">
+            <div class="pie-grilla">
+                <div>
+                    <img src="media/img/logo-blanco.png" alt="SysDevUp" width="284" height="186" loading="lazy">
+                    <address>
+                        <span>Quito, Ecuador</span>
+                        <a href="tel:+593999823447">+593 99 982 3447</a>
+                        <a href="mailto:soporte@sysdevup.com">soporte@sysdevup.com</a>
+                    </address>
+                </div>
+                <div>
+                    <h2>Productos</h2>
+                    <ul>
+                        <li><a href="facturacion-electronica">Facturación electrónica</a></li>
+                        <li><a href="control-de-inventarios">Control de inventarios</a></li>
+                        <li><a href="sistema-contable">Sistema contable</a></li>
+                        <li><a href="software-para-consultorios-medicos">Consultorios médicos</a></li>
+                        <li><a href="software-para-servicio-tecnico">Servicio técnico</a></li>
+                        <li><a href="automatizacion-de-procesos">Automatización de procesos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>SysDevUp</h2>
+                    <ul>
+                        <li><a href="sobre-sysdevup">Sobre SysDevUp</a></li>
+                        <li><a href="./#como-empezar">Cómo empezar</a></li>
+                        <li><a href="guias">Guías</a></li>
+                        <li><a href="sobre-sysdevup#contacto">Contacto</a></li>
+                        <li><a href="https://sistema.sysdevup.com/" target="_blank" rel="noopener noreferrer">Acceder al sistema</a></li>
+                        <li><a href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                        <li><a href="https://www.facebook.com/profile.php?id=61591653293172" target="_blank" rel="noopener noreferrer me">Facebook</a></li>
+                        <li><a href="https://www.tiktok.com/@sysdevup" target="_blank" rel="noopener noreferrer me">TikTok</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Legal</h2>
+                    <ul>
+                        <li><a href="politica-de-privacidad">Política de privacidad</a></li>
+                        <li><a href="terminos-y-condiciones">Términos y condiciones</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="pie-legal">&copy; 2026 SysDevUp. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <a class="whatsapp-flotante" href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.1 4 4.1-1.07A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.2 15.03l-.28-.17-2.44.64.65-2.38-.18-.29A8.1 8.1 0 0 1 12.04 3.8zm-3.2 3.6c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.7 2.7 4.19 3.68 2.07.82 2.5.66 2.95.62.45-.04 1.44-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.69-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.47-.4-.41-.55-.41z"/></svg></a>
+    <script src="js/sitio.js?1.0.0" defer></script>
+</body>
+
+</html>

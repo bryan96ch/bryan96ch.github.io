@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cómo llevar el inventario de un negocio pequeño: existencias por bodega, el kárdex, el costo promedio ponderado con un ejemplo, el stock mínimo y cómo conectar el inventario con las ventas.">
+    <meta property="og:title" content="Control de inventario para un negocio pequeño: kárdex, costo promedio y stock mínimo">
+    <meta property="og:description" content="Cómo llevar el inventario de un negocio pequeño: existencias por bodega, el kárdex, el costo promedio ponderado con un ejemplo, el stock mínimo y cómo conectar el inventario con las ventas.">
+    <meta property="og:image" content="https://sysdevup.com/media/img/compartir-control-de-inventarios.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="SysDevUp: control de inventarios en Ecuador">
+    <meta property="og:url" content="https://sysdevup.com/guia-control-de-inventario">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="SysDevUp">
+    <meta property="og:locale" content="es_EC">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Control de inventario para un negocio pequeño: kárdex, costo promedio y stock mínimo">
+    <meta name="twitter:description" content="Cómo llevar el inventario de un negocio pequeño: existencias por bodega, el kárdex, el costo promedio ponderado con un ejemplo, el stock mínimo y cómo conectar el inventario con las ventas.">
+    <meta name="twitter:image" content="https://sysdevup.com/media/img/compartir-control-de-inventarios.jpg">
+    <link rel="icon" type="image/png" href="media/img/icono.png">
+    <title>Control de inventario: kárdex y costo promedio | SysDevUp</title>
+    <link rel="canonical" href="https://sysdevup.com/guia-control-de-inventario">
+    <meta name="theme-color" content="#071a33">
+    <link rel="preload" href="fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/sitio.css?1.0.3">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ProfessionalService",
+                "@id": "https://sysdevup.com/#organizacion",
+                "name": "SysDevUp",
+                "url": "https://sysdevup.com/",
+                "logo": "https://sysdevup.com/media/img/logo.png",
+                "image": "https://sysdevup.com/media/img/compartir-inicio.jpg",
+                "description": "Facturación electrónica, inventarios, contabilidad, software para consultorios y para servicio técnico, y automatización de procesos en Ecuador.",
+                "telephone": "+593999823447",
+                "email": "soporte@sysdevup.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Quito",
+                    "addressRegion": "Pichincha",
+                    "addressCountry": "EC"
+                },
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Ecuador"
+                },
+                "contactPoint": [
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "ventas",
+                        "telephone": "+593999823447",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    },
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "soporte técnico",
+                        "telephone": "+593999823447",
+                        "email": "soporte@sysdevup.com",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    }
+                ],
+                "sameAs": [
+                    "https://www.facebook.com/profile.php?id=61591653293172",
+                    "https://www.tiktok.com/@sysdevup"
+                ],
+                "knowsAbout": [
+                    "Facturación electrónica en Ecuador",
+                    "Control de inventarios para negocios",
+                    "Contabilidad para empresas obligadas a llevarla",
+                    "Software para empresas de servicio técnico y talleres",
+                    "Automatización de procesos",
+                    "Software para consultorios médicos"
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Servicios de SysDevUp",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Facturación electrónica",
+                                "url": "https://sysdevup.com/facturacion-electronica"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Control de inventarios",
+                                "url": "https://sysdevup.com/control-de-inventarios"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sistema contable",
+                                "url": "https://sysdevup.com/sistema-contable"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para consultorios médicos",
+                                "url": "https://sysdevup.com/software-para-consultorios-medicos"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para servicio técnico y talleres",
+                                "url": "https://sysdevup.com/software-para-servicio-tecnico"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Automatización de procesos",
+                                "url": "https://sysdevup.com/automatizacion-de-procesos"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://sysdevup.com/#sitio",
+                "url": "https://sysdevup.com/",
+                "name": "SysDevUp",
+                "inLanguage": "es-EC",
+                "publisher": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                }
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://sysdevup.com/guia-control-de-inventario#pagina",
+                "url": "https://sysdevup.com/guia-control-de-inventario",
+                "name": "Control de inventario: kárdex y costo promedio | SysDevUp",
+                "description": "Cómo llevar el inventario de un negocio pequeño: existencias por bodega, el kárdex, el costo promedio ponderado con un ejemplo, el stock mínimo y cómo conectar el inventario con las ventas.",
+                "inLanguage": "es-EC",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/#sitio"
+                },
+                "primaryImageOfPage": {
+                    "@type": "ImageObject",
+                    "url": "https://sysdevup.com/media/img/compartir-control-de-inventarios.jpg"
+                },
+                "dateModified": "2026-11-30",
+                "mainEntity": {
+                    "@id": "https://sysdevup.com/guia-control-de-inventario#articulo"
+                },
+                "breadcrumb": {
+                    "@id": "https://sysdevup.com/guia-control-de-inventario#migas"
+                }
+            },
+            {
+                "@type": "Article",
+                "@id": "https://sysdevup.com/guia-control-de-inventario#articulo",
+                "headline": "Control de inventario para un negocio pequeño: kárdex, costo promedio y stock mínimo",
+                "description": "Cómo llevar el inventario de un negocio pequeño: existencias por bodega, el kárdex, el costo promedio ponderado con un ejemplo, el stock mínimo y cómo conectar el inventario con las ventas.",
+                "inLanguage": "es-EC",
+                "author": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                },
+                "publisher": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                },
+                "datePublished": "2026-11-30",
+                "dateModified": "2026-11-30",
+                "mainEntityOfPage": {
+                    "@id": "https://sysdevup.com/guia-control-de-inventario#pagina"
+                },
+                "image": "https://sysdevup.com/media/img/compartir-control-de-inventarios.jpg"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://sysdevup.com/guia-control-de-inventario#migas",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Inicio",
+                        "item": "https://sysdevup.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Guías",
+                        "item": "https://sysdevup.com/guias"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Control de inventario",
+                        "item": "https://sysdevup.com/guia-control-de-inventario"
+                    }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://sysdevup.com/guia-control-de-inventario#preguntas",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/guia-control-de-inventario#pagina"
+                },
+                "inLanguage": "es-EC",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué es el kárdex?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Es el registro de cada entrada y salida de un producto, con su fecha, su motivo y el saldo que deja. Sirve para saber cuánto hay y para encontrar dónde empezó una diferencia."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué método de costo uso?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "El costo promedio ponderado es uno de los que admiten las normas contables (NIC 2), junto con el FIFO. Es sencillo: cada compra recalcula el costo de lo que tienes. Tu contador te dirá cuál conviene a tu negocio."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Cada cuánto debo contar el inventario?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Depende de cuánto se mueve. Lo que más vendes, más seguido. Lo importante es comparar el conteo con el kárdex y registrar cada ajuste con su motivo."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Necesito facturación electrónica para llevar el inventario?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. El inventario se puede llevar por su cuenta. Pero si facturas, conviene que estén conectados: así cada venta descuenta el stock sin anotarla dos veces."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body class="c-inv">
+    <a class="saltar" href="#contenido">Ir al contenido</a>
+    <header class="cabecera oscuro">
+        <div class="envoltura cabecera-in">
+            <a href="./" class="marca"><img src="media/img/logo-blanco.png" alt="SysDevUp, ir al inicio" width="284" height="186"></a>
+            <nav class="nav" aria-label="Principal">
+                <details class="productos">
+                    <summary>Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                    <div class="panel-productos">
+                        <ul class="lista-productos">
+                            <li><a class="producto-fila c-fac" href="facturacion-electronica"><span class="punto" aria-hidden="true"></span><span><strong>Facturación electrónica</strong><span>Facturas, retenciones y guías del SRI, con inventario</span></span><em>desde $19/año</em></a></li>
+                            <li><a class="producto-fila c-inv" href="control-de-inventarios"><span class="punto" aria-hidden="true"></span><span><strong>Control de inventarios</strong><span>Existencias por bodega, kárdex y compras</span></span><em>desde $0/año</em></a></li>
+                            <li><a class="producto-fila c-con" href="sistema-contable"><span class="punto" aria-hidden="true"></span><span><strong>Sistema contable</strong><span>Asientos que salen solos de tus facturas</span></span><em>$199/año</em></a></li>
+                            <li><a class="producto-fila c-cli" href="software-para-consultorios-medicos"><span class="punto" aria-hidden="true"></span><span><strong>Consultorios médicos</strong><span>Agenda, historia clínica, recetas y factura</span></span><em>desde $39,99/mes</em></a></li>
+                            <li><a class="producto-fila c-st" href="software-para-servicio-tecnico"><span class="punto" aria-hidden="true"></span><span><strong>Servicio técnico</strong><span>A domicilio o en tu taller, y la factura</span></span><em>desde $35/mes</em></a></li>
+                            <li><a class="producto-fila c-aut" href="automatizacion-de-procesos"><span class="punto" aria-hidden="true"></span><span><strong>Automatización de procesos</strong><span>Recordatorios, avisos y flujos entre tus herramientas</span></span><em>a cotizar</em></a></li>
+                        </ul>
+                    </div>
+                </details>
+                <a class="nav-enlace" href="./#como-empezar">Cómo empezar</a>
+                <a class="nav-enlace" href="guias">Guías</a>
+                <a class="nav-enlace nav-acceder" href="https://sistema.sysdevup.com/" target="_blank" rel="noopener noreferrer">Acceder al sistema</a>
+                <a class="boton boton-claro boton-chico" href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </nav>
+            <details class="menu-movil">
+                <summary aria-label="Menú"><svg class="icono-abrir" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icono-cerrar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
+                <div class="panel-movil">
+                    <ul class="lista-productos">
+                        <li><a class="producto-fila c-fac" href="facturacion-electronica"><span class="punto" aria-hidden="true"></span><span><strong>Facturación electrónica</strong><span>Con inventario incluido</span></span><em>desde $19/año</em></a></li>
+                        <li><a class="producto-fila c-inv" href="control-de-inventarios"><span class="punto" aria-hidden="true"></span><span><strong>Control de inventarios</strong><span>Bodegas, kárdex y compras</span></span><em>desde $0/año</em></a></li>
+                        <li><a class="producto-fila c-con" href="sistema-contable"><span class="punto" aria-hidden="true"></span><span><strong>Sistema contable</strong><span>Asientos desde tus facturas</span></span><em>$199/año</em></a></li>
+                        <li><a class="producto-fila c-cli" href="software-para-consultorios-medicos"><span class="punto" aria-hidden="true"></span><span><strong>Consultorios médicos</strong><span>Agenda, historia y recetas</span></span><em>desde $39,99/mes</em></a></li>
+                        <li><a class="producto-fila c-st" href="software-para-servicio-tecnico"><span class="punto" aria-hidden="true"></span><span><strong>Servicio técnico</strong><span>A domicilio o en tu taller</span></span><em>desde $35/mes</em></a></li>
+                        <li><a class="producto-fila c-aut" href="automatizacion-de-procesos"><span class="punto" aria-hidden="true"></span><span><strong>Automatización de procesos</strong><span>Avisos y flujos entre herramientas</span></span><em>a cotizar</em></a></li>
+                    </ul>
+                    <div class="otros">
+                        <a href="./#como-empezar">Cómo empezar</a>
+                        <a href="guias">Guías</a>
+                        <a href="https://sistema.sysdevup.com/" target="_blank" rel="noopener noreferrer">Acceder al sistema</a>
+                        <a class="boton boton-claro" href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>
+                    </div>
+                </div>
+            </details>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="portada portada-legal oscuro">
+            <div class="envoltura">
+                <nav class="migas" aria-label="Migas de pan"><a href="./">Inicio</a><span aria-hidden="true">/</span><a href="guias">Guías</a><span aria-hidden="true">/</span><span aria-current="page">Control de inventario</span></nav>
+                <h1>Control de inventario para un negocio pequeño: kárdex, costo promedio y stock mínimo</h1>
+                <p class="bajada">Saber qué tienes, dónde está y cuánto te costó. Lo básico para dejar el cuaderno, con ejemplos.</p>
+                <p class="guia-datos">Actualizada el 30 de noviembre de 2026 · Por el equipo de SysDevUp</p>
+            </div>
+        </section>
+
+        <section class="seccion seccion-resumen" aria-labelledby="titulo-resumen">
+            <div class="envoltura">
+                <div class="resumen">
+                    <h2 id="titulo-resumen">En pocas palabras</h2>
+                    <dl>
+                        <div><dt>Existencias</dt><dd>Cuánto hay de cada producto en cada bodega o local.</dd></div>
+                        <div><dt>Kárdex</dt><dd>El registro de cada entrada y salida de un producto, con el saldo que deja.</dd></div>
+                        <div><dt>Costo promedio</dt><dd>Cada compra recalcula el costo de lo que tienes: el valor total dividido para las unidades.</dd></div>
+                        <div><dt>Stock mínimo</dt><dd>La cantidad que, al alcanzarla, te avisa que toca reponer.</dd></div>
+                        <div><dt>Con las ventas</dt><dd>Cada venta facturada descuenta el stock, sin anotarla dos veces.</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <div class="seccion">
+            <div class="envoltura">
+                <article class="legal">
+                    <section>
+                        <h2>Por qué llevar el inventario</h2>
+                        <p>Sin control, sabes que algo falta cuando un cliente lo pide. Llevar el inventario te dice qué tienes, qué se vende, qué está quieto ocupando dinero y cuándo comprar, y te permite encontrar una diferencia antes de que se vuelva una pérdida.</p>
+                    </section>
+                    <section>
+                        <h2>Existencias por producto y por bodega</h2>
+                        <p>Si tienes más de un local o una bodega aparte, cada producto lleva su saldo en cada una. Pasar mercadería de una bodega a otra se registra como un movimiento más, para que los dos saldos sigan cuadrando.</p>
+                    </section>
+                    <section>
+                        <h2>El kárdex: cada movimiento con su saldo</h2>
+                        <p>El kárdex es la ficha de un producto en la que se anota cada entrada y cada salida, con su fecha, su motivo y el saldo que queda. Por ejemplo:</p>
+                        <div class="tabla-envoltura"><table class="tabla">
+                            <thead><tr><th scope="col">Fecha</th><th scope="col">Movimiento</th><th scope="col">Entra</th><th scope="col">Sale</th><th scope="col">Saldo</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">1 de noviembre</th><td>Saldo inicial</td><td></td><td></td><td>10</td></tr>
+                                <tr><th scope="row">3 de noviembre</th><td>Compra al proveedor</td><td>20</td><td></td><td>30</td></tr>
+                                <tr><th scope="row">5 de noviembre</th><td>Venta</td><td></td><td>12</td><td>18</td></tr>
+                                <tr><th scope="row">8 de noviembre</th><td>Ajuste: producto dañado</td><td></td><td>1</td><td>17</td></tr>
+                            </tbody>
+                        </table></div>
+                        <p>Si al contar encuentras 16 y no 17, el kárdex te deja ver desde qué movimiento empezó la diferencia.</p>
+                    </section>
+                    <section>
+                        <h2>El costo promedio ponderado</h2>
+                        <p>Cada vez que compras, el costo del producto se recalcula: se suma el valor de lo que tenías al valor de la compra y se divide para todas las unidades.</p>
+                        <div class="tabla-envoltura"><table class="tabla">
+                            <thead><tr><th scope="col">Paso</th><th scope="col">Unidades</th><th scope="col">Costo unitario</th><th scope="col">Valor</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">Tenías</th><td>10</td><td>$5,00</td><td>$50,00</td></tr>
+                                <tr><th scope="row">Compras</th><td>20</td><td>$6,50</td><td>$130,00</td></tr>
+                                <tr><th scope="row">Quedan</th><td>30</td><td>$6,00</td><td>$180,00</td></tr>
+                                <tr><th scope="row">Vendes</th><td>12</td><td>$6,00</td><td>$72,00</td></tr>
+                                <tr><th scope="row">Te quedan</th><td>18</td><td>$6,00</td><td>$108,00</td></tr>
+                            </tbody>
+                        </table></div>
+                        <p>La fórmula es (valor de lo que tenías + valor de la compra) ÷ (unidades que tenías + unidades compradas): $180 ÷ 30 = $6,00. Las ventas no cambian el costo promedio: salen al costo que había. Las normas contables (NIC 2, Inventarios) admiten el costo promedio ponderado y el método FIFO, primero en entrar, primero en salir; tu contador te dirá cuál te conviene.</p>
+                    </section>
+                    <section>
+                        <h2>Stock mínimo y cuándo reponer</h2>
+                        <p>El stock mínimo es la cantidad que, al alcanzarla, te dice que hay que pedir más. Una forma sencilla de calcularla: lo que vendes en promedio por día, multiplicado por los días que tarda tu proveedor en entregar, más un colchón por si las ventas suben.</p>
+                        <p>Por ejemplo, si vendes 4 unidades al día y tu proveedor tarda 5 días, necesitas 20 unidades para aguantar la espera. Con un colchón de 6, tu stock mínimo es 26.</p>
+                    </section>
+                    <section>
+                        <h2>Cómo evitar pérdidas</h2>
+                        <ul>
+                            <li>Cuenta lo que tienes cada cierto tiempo y compáralo con el kárdex, empezando por lo que más se vende.</li>
+                            <li>Registra cada ajuste con su motivo: dañado, vencido, faltante.</li>
+                            <li>Registra los traslados entre bodegas, para que ningún saldo quede inflado.</li>
+                            <li>Revisa qué productos llevan tiempo sin moverse: son dinero quieto.</li>
+                            <li>Define quién puede registrar entradas, salidas y ajustes.</li>
+                        </ul>
+                    </section>
+                    <section>
+                        <h2>Conectar el inventario con las ventas y las compras</h2>
+                        <p>Si facturas en un sistema y llevas el inventario en otro, cada venta se anota dos veces y tarde o temprano una se olvida. Cuando están conectados, cada compra sube el stock con su costo y cada factura descuenta lo vendido.</p>
+                    </section>
+                    <section>
+                        <h2>Los informes que conviene mirar</h2>
+                        <ul>
+                            <li><strong>Valorización:</strong> cuánto vale tu inventario a una fecha.</li>
+                            <li><strong>Rotación:</strong> qué se mueve y qué está dormido.</li>
+                            <li><strong>Movimientos:</strong> qué entró y qué salió en un periodo.</li>
+                            <li><strong>Reposición:</strong> qué está por debajo de su stock mínimo.</li>
+                        </ul>
+                    </section>
+                    <section>
+                        <h2>Fuentes</h2>
+                        <ul>
+                            <li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/" target="_blank" rel="noopener noreferrer">NIC 2, Inventarios (IFRS Foundation)</a></li>
+                        </ul>
+                        <p class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.4"/></svg><span><strong>Esta guía explica lo general.</strong> La norma cambia: para tu caso, revisa lo vigente en el SRI o consulta con tu contador.</span></p>
+                    </section>
+                </article>
+                <p class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5h7"/></svg><span><strong>¿Quieres dejar el cuaderno?</strong> El <a href="control-de-inventarios">control de inventarios de SysDevUp</a> lleva existencias por bodega, kárdex, compras con costo promedio, stock mínimo y estos cuatro informes. Se puede usar solo, desde el plan gratuito, o con la facturación, que ya lo trae incluido.</span></p>
+            </div>
+        </div>
+
+        <section class="seccion claro" id="preguntas-frecuentes" aria-labelledby="titulo-preguntas">
+            <div class="envoltura">
+                <div class="seccion-cabeza">
+                    <h2 id="titulo-preguntas">Preguntas frecuentes</h2>
+                </div>
+                <div class="preguntas">
+                    <details><summary>¿Qué es el kárdex? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Es el registro de cada entrada y salida de un producto, con su fecha, su motivo y el saldo que deja. Sirve para saber cuánto hay y para encontrar dónde empezó una diferencia.</p></details>
+                    <details><summary>¿Qué método de costo uso? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>El costo promedio ponderado es uno de los que admiten las normas contables (NIC 2), junto con el FIFO. Es sencillo: cada compra recalcula el costo de lo que tienes. Tu contador te dirá cuál conviene a tu negocio.</p></details>
+                    <details><summary>¿Cada cuánto debo contar el inventario? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Depende de cuánto se mueve. Lo que más vendes, más seguido. Lo importante es comparar el conteo con el kárdex y registrar cada ajuste con su motivo.</p></details>
+                    <details><summary>¿Necesito facturación electrónica para llevar el inventario? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. El inventario se puede llevar por su cuenta. Pero si facturas, conviene que estén conectados: así cada venta descuenta el stock sin anotarla dos veces.</p></details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cierre oscuro" aria-labelledby="titulo-cierre">
+            <div class="envoltura">
+                <h2 id="titulo-cierre">¿Ordenamos tu inventario?</h2>
+                <p>Cuéntanos qué vendes y cuántos productos tienes, y te decimos con qué plan empezar.</p>
+                <a class="boton boton-claro" href="https://wa.me/+593999823447?text=Hola, leí la guía de control de inventario y quiero información. Vengo de la página web." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.1 4 4.1-1.07A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.2 15.03l-.28-.17-2.44.64.65-2.38-.18-.29A8.1 8.1 0 0 1 12.04 3.8zm-3.2 3.6c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.7 2.7 4.19 3.68 2.07.82 2.5.66 2.95.62.45-.04 1.44-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.69-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.47-.4-.41-.55-.41z"/></svg> Escríbenos por WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="envoltura">
+            <div class="pie-grilla">
+                <div>
+                    <img src="media/img/logo-blanco.png" alt="SysDevUp" width="284" height="186" loading="lazy">
+                    <address>
+                        <span>Quito, Ecuador</span>
+                        <a href="tel:+593999823447">+593 99 982 3447</a>
+                        <a href="mailto:soporte@sysdevup.com">soporte@sysdevup.com</a>
+                    </address>
+                </div>
+                <div>
+                    <h2>Productos</h2>
+                    <ul>
+                        <li><a href="facturacion-electronica">Facturación electrónica</a></li>
+                        <li><a href="control-de-inventarios">Control de inventarios</a></li>
+                        <li><a href="sistema-contable">Sistema contable</a></li>
+                        <li><a href="software-para-consultorios-medicos">Consultorios médicos</a></li>
+                        <li><a href="software-para-servicio-tecnico">Servicio técnico</a></li>
+                        <li><a href="automatizacion-de-procesos">Automatización de procesos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>SysDevUp</h2>
+                    <ul>
+                        <li><a href="sobre-sysdevup">Sobre SysDevUp</a></li>
+                        <li><a href="./#como-empezar">Cómo empezar</a></li>
+                        <li><a href="guias">Guías</a></li>
+                        <li><a href="sobre-sysdevup#contacto">Contacto</a></li>
+                        <li><a href="https://sistema.sysdevup.com/" target="_blank" rel="noopener noreferrer">Acceder al sistema</a></li>
+                        <li><a href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                        <li><a href="https://www.facebook.com/profile.php?id=61591653293172" target="_blank" rel="noopener noreferrer me">Facebook</a></li>
+                        <li><a href="https://www.tiktok.com/@sysdevup" target="_blank" rel="noopener noreferrer me">TikTok</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Legal</h2>
+                    <ul>
+                        <li><a href="politica-de-privacidad">Política de privacidad</a></li>
+                        <li><a href="terminos-y-condiciones">Términos y condiciones</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="pie-legal">&copy; 2026 SysDevUp. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <a class="whatsapp-flotante" href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.1 4 4.1-1.07A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.2 15.03l-.28-.17-2.44.64.65-2.38-.18-.29A8.1 8.1 0 0 1 12.04 3.8zm-3.2 3.6c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.7 2.7 4.19 3.68 2.07.82 2.5.66 2.95.62.45-.04 1.44-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.69-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.47-.4-.41-.55-.41z"/></svg></a>
+    <script src="js/sitio.js?1.0.0" defer></script>
+</body>
+
+</html>

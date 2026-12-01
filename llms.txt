@@ -19,9 +19,20 @@ Datos para entender la oferta:
 - [Software para consultorios médicos](https://sysdevup.com/software-para-consultorios-medicos): agenda de citas, ficha del paciente, historia clínica en formato SOAP, recetas, certificados y órdenes de exámenes, con la facturación electrónica incluida. Planes mensuales: Consultorio $39,99 (1 profesional, 200 citas al mes), Clínica $79,99 (hasta 4 profesionales, 700 citas) y Centro $169,99 (hasta 12 profesionales, 2.000 citas).
 - [Software para servicio técnico y talleres](https://sysdevup.com/software-para-servicio-tecnico): órdenes de trabajo, el técnico en el celular, recepción de equipos con fotos y firma del cliente, presupuesto, aviso de que está listo y la factura del SRI desde la orden, con la facturación y el inventario incluidos. Planes mensuales: Individual $35 (1 técnico), Equipo $70 (hasta 3) y Empresa $135 (hasta 8); para quien ya factura con SysDevUp, $30, $58 y $102 al mes.
 
+- [Automatización de procesos](https://sysdevup.com/automatizacion-de-procesos): un servicio aparte del sistema: flujos que hacen solos recordatorios, avisos y el paso de datos entre las herramientas que el cliente ya usa, con Make, n8n u otras. Se cotiza por proyecto. SysDevUp no hace desarrollo de software a medida.
+
+## Guías
+
+- [Facturación electrónica en Ecuador: cómo funciona y qué necesitas](https://sysdevup.com/guia-facturacion-electronica-ecuador): firma electrónica, clave de acceso de 49 dígitos, recepción y autorización del SRI, RIDE, ambientes de pruebas y producción, y plazos de envío y anulación, con sus fuentes.
+- [Los comprobantes electrónicos del SRI y cuándo se usa cada uno](https://sysdevup.com/guia-comprobantes-electronicos-sri): factura (01), liquidación de compra (03), nota de crédito (04), nota de débito (05), guía de remisión (06) y comprobante de retención (07).
+- [Facturación electrónica para RIMPE](https://sysdevup.com/guia-facturacion-electronica-rimpe): emprendedores y negocios populares, sus comprobantes, su leyenda, el IVA (tarifa 0 % para negocios populares según el art. 97.9 de la LRTI) y qué pasa al superar USD 20.000.
+- [Cómo elegir un sistema de facturación electrónica en Ecuador](https://sysdevup.com/guia-como-elegir-sistema-de-facturacion): una lista para comparar proveedores, y cómo responde SysDevUp a cada punto.
+- [Control de inventario para un negocio pequeño](https://sysdevup.com/guia-control-de-inventario): existencias por bodega, kárdex, costo promedio ponderado con un ejemplo y stock mínimo.
+
 ## Empresa
 
 - [Inicio](https://sysdevup.com/): qué es SysDevUp, cómo se conectan los módulos y cómo se empieza: nos escribes por WhatsApp, lo configuramos contigo y facturas desde donde estés.
+- [Sobre SysDevUp y contacto](https://sysdevup.com/sobre-sysdevup): quiénes somos, qué hacemos, cómo trabajamos, lo que no somos y todos los canales de contacto.
 
 ## Optional
 

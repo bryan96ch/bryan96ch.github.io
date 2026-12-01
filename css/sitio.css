@@ -19,6 +19,7 @@
   --con:#f2b31b;--con-texto:#946500;--con-tinte:#fdf3dc;
   --cli:#ff6b4a;--cli-texto:#c23f27;--cli-tinte:#fde9e3;
   --st:#9b7bff;--st-texto:#6744c4;--st-tinte:#efe9fd;
+  --aut:#e0559a;--aut-texto:#b02a6f;--aut-tinte:#fbe6f1;
   --foco:#1d5fc4;
   --radio:28px;
   --curva:cubic-bezier(.16,1,.3,1);
@@ -28,7 +29,7 @@
 }
 
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scrollbar-color:#9fb3cf var(--claro);-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:5.75rem;scrollbar-color:#9fb3cf var(--claro);-webkit-text-size-adjust:100%}
 body{margin:0;font-family:Barlow,system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;color:var(--tinta);background:var(--blanco);caret-color:var(--fac-texto);text-rendering:optimizeLegibility}
 ::selection{background:var(--fac-texto);color:#fff}
 img,svg{display:block;max-width:100%}
@@ -80,6 +81,7 @@ a:hover{text-decoration-thickness:2px}
 .c-con{--c:var(--con);--ct:var(--con-texto);--tinte:var(--con-tinte)}
 .c-cli{--c:var(--cli);--ct:var(--cli-texto);--tinte:var(--cli-tinte)}
 .c-st{--c:var(--st);--ct:var(--st-texto);--tinte:var(--st-tinte)}
+.c-aut{--c:var(--aut);--ct:var(--aut-texto);--tinte:var(--aut-tinte)}
 .nav-acceder{color:var(--sobre-oscuro);font-size:.98rem}
 .nav .boton{margin-left:.5rem}
 .menu-movil{display:none}
@@ -175,9 +177,9 @@ a:hover{text-decoration-thickness:2px}
 
 .empezar{background:var(--claro)}
 .ruta{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;position:relative;counter-reset:paso}
-.ruta::before{content:"";position:absolute;left:calc((100% - 4rem) / 6);right:calc((100% - 4rem) / 6);top:22.5px;height:9px;border-radius:9px;background:var(--fac)}
+.ruta::before{content:"";position:absolute;left:calc((100% - 4rem) / 6);right:calc((100% - 4rem) / 6);top:22.5px;height:9px;border-radius:9px;background:var(--c,var(--fac))}
 .ruta li{position:relative;counter-increment:paso;text-align:center}
-.ruta li::before{content:counter(paso);display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#fff;border:6px solid var(--fac);font:700 1.3rem/1 Barlow,sans-serif;color:var(--marino);margin:0 auto 1.4rem;position:relative;z-index:1}
+.ruta li::before{content:counter(paso);display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#fff;border:6px solid var(--c,var(--fac));font:700 1.3rem/1 Barlow,sans-serif;color:var(--marino);margin:0 auto 1.4rem;position:relative;z-index:1}
 .ruta h3{font-size:1.4rem;margin-bottom:.55rem}
 .ruta p{color:var(--tinta-suave)}
 .ruta p a{font-weight:600}
@@ -295,6 +297,17 @@ a:hover{text-decoration-thickness:2px}
 .legal ul{margin:0 0 1rem;padding:0;list-style:none;display:grid;gap:.5rem}
 .legal li{position:relative;padding-left:1.5rem}
 .legal li::before{content:"";position:absolute;left:0;top:.5em;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--ct)}
+.legal ol{margin:0 0 1rem;padding:0;list-style:none;display:grid;gap:.6rem;counter-reset:legal}
+.legal ol li{counter-increment:legal;padding-left:2.1rem}
+.legal ol li::before{content:counter(legal);top:.05em;width:24px;height:24px;display:grid;place-items:center;font-size:.78rem;font-weight:700;line-height:1;color:var(--marino)}
+.legal h2 a{color:inherit;text-decoration:none}
+.legal h2 a:hover{text-decoration:underline}
+.guia-datos{margin-top:1rem;font-size:.95rem;color:var(--sobre-oscuro)}
+.tabla-envoltura{overflow-x:auto;margin:0 0 1.25rem}
+.tabla{width:100%;border-collapse:collapse;font-size:.98rem}
+.tabla th,.tabla td{text-align:left;vertical-align:top;padding:.7rem .9rem;border-bottom:1px solid var(--borde)}
+.tabla thead th{font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-suave);border-bottom:2px solid var(--borde)}
+.tabla tbody th{font-weight:600;white-space:nowrap}
 
 @media (max-width:1100px){
   .garantias{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -355,7 +368,7 @@ a:hover{text-decoration-thickness:2px}
   .mapa .rotulo-chico{display:none}
   .ruta{grid-template-columns:1fr;gap:1.75rem}
   .ruta::before{display:none}
-  .ruta li:not(:last-child)::after{content:"";position:absolute;left:22.5px;top:27px;width:9px;height:calc(100% + 1.75rem);background:var(--fac)}
+  .ruta li:not(:last-child)::after{content:"";position:absolute;left:22.5px;top:27px;width:9px;height:calc(100% + 1.75rem);background:var(--c,var(--fac))}
   .ruta li{display:grid;grid-template-columns:54px 1fr;column-gap:1.1rem;text-align:left}
   .ruta li::before{margin:0;grid-row:span 2}
   .ruta p{margin-inline:0}
@@ -363,6 +376,9 @@ a:hover{text-decoration-thickness:2px}
   .garantias{grid-template-columns:1fr}
   .resumen dl>div{grid-template-columns:1fr;row-gap:.3rem}
   .resumen dd{padding-left:calc(12px + .75rem)}
+  .tabla{font-size:.92rem}
+  .tabla th,.tabla td{padding:.6rem .5rem}
+  .tabla tbody th{white-space:normal}
 }
 @media (max-width:480px){
   .marca img{height:46px}

@@ -17,6 +17,9 @@ Cada página tiene su propio público, con una misma identidad visual (decidido 
   - **Sistema contable**: empresas y personas obligadas a llevar contabilidad, y su contador.
   - **Consultorios médicos**: profesionales de la salud y centros médicos.
   - **Servicio técnico**: empresas de servicio técnico y talleres con técnicos en la calle.
+  - **Automatización de procesos** (desde el 2026-11-30): negocios con tareas que se repiten entre varias herramientas.
+- **«Sobre SysDevUp»** (`/sobre-sysdevup`) dice quién es la marca, qué hace, cómo trabaja, lo que no es, y reúne el contacto (`#contacto`).
+- **Las guías** (`/guias` y cinco `guia-*`) le hablan a quien todavía no busca un sistema sino una respuesta: cómo funciona la facturación electrónica, los comprobantes del SRI, el RIMPE, cómo elegir un sistema y el control de inventario.
 - Llegan por buscadores, redes o recomendación, y deciden conversando por WhatsApp.
 
 ## Product Purpose
@@ -43,24 +46,28 @@ El sitio sirve para que el visitante entienda qué le sirve a él, vea el precio
 - Para emitir comprobantes hace falta una **firma electrónica** vigente, que emite una entidad certificadora. No está incluida en ningún plan; SysDevUp orienta a quien no la tiene.
 - El sistema funciona en el navegador, en computadora, tablet o celular, sin instalar nada.
 - **El único canal de venta es WhatsApp**: +593 99 982 3447, con el mensaje ya escrito según el plan. «Acceder al sistema» lleva a sistema.sysdevup.com y es para quien ya es cliente.
+- **Contacto publicado** (decidido el 2026-11-30): además de WhatsApp y el teléfono, el correo `soporte@sysdevup.com` (Cloudflare Email Routing lo reenvía al buzón del usuario) y los perfiles de Facebook (`profile.php?id=61591653293172`) y TikTok (`@sysdevup`), que son el `sameAs` del JSON-LD. Van en el pie de todas las páginas y en «Sobre SysDevUp».
 - **Cómo se cobra cada producto:**
   - al año: facturación (desde $19), inventarios (desde $0) y contabilidad ($199);
-  - al mes: consultorios (desde $39,99) y servicio técnico (desde $35).
+  - al mes: consultorios (desde $39,99) y servicio técnico (desde $35);
+  - automatización de procesos: se cotiza por proyecto, sin precio publicado.
 - **Los precios publicados son finales**: SysDevUp factura con IVA 0 %, así que nunca se les agrega «+ IVA».
-- **Las cifras del sitio deben coincidir con los planes del sistema en producción.** Se leen de ahí antes de publicar un cambio. Viven también en el JSON-LD de cada página.
+- **Las cifras del sitio deben coincidir con los planes del sistema en producción.** Se leen de ahí antes de publicar un cambio. Viven también en el JSON-LD de cada página y en `llms.txt`.
+- **Los planes de facturación tienen las mismas funciones** (decidido el 2026-11-30): las tarjetas solo distinguen lo que de verdad cambia —documentos, productos, establecimientos, puntos de emisión, usuarios (1, 4, 6 y 10), el correo desde la dirección de la empresa (desde Negocio) y el acompañamiento—. Los usuarios los fija SysDevUp en cada empresa (`emp_max_usuarios`) según esa escala.
 
 ## Capabilities and Constraints
 
 - **Lo que ya no se ofrece:**
   - páginas web, desde el 2026-11-03;
-  - sistemas a medida, desde el 2026-11-21.
+  - sistemas a medida, desde el 2026-11-21. La automatización de procesos sí se ofrece, con página propia desde el 2026-11-30, y la página dice expresamente que no es desarrollo a medida.
 
   La atención por WhatsApp con IA existe, pero no va en el sitio, por decisión del usuario.
 - **Técnica:**
   - HTML y CSS estáticos, sin compilación, una página por producto y URL sin `.html`;
   - el JS solo maneja el menú y las animaciones de entrada;
   - se publica con `git push` y lo sirve un Worker de Cloudflare que sube todo el repositorio (lo que no debe publicarse va en `.assetsignore`);
-  - el CSS va sin comentarios.
+  - el CSS va sin comentarios;
+  - el JSON-LD de todas las páginas lo genera `herramientas/datos-estructurados.php` (no se publica): la organización sale de una sola definición y las preguntas frecuentes, de los `<details>` visibles. Se corre antes de cada commit, y `--comprobar` revisa precios, enlaces, anclas y `llms.txt`.
 - **Texto:**
   - español de Ecuador, de tú, nunca con voseo;
   - vender sin que parezca venta: «ya lo tenemos», sin urgencias ni el plazo del SRI como amenaza.
@@ -68,7 +75,8 @@ El sitio sirve para que el visitante entienda qué le sirve a él, vea el precio
   - una certificación o autorización del SRI;
   - cifras de clientes, de comprobantes o de calificaciones;
   - testimonios;
-  - descuentos tachados que no existan.
+  - descuentos tachados que no existan;
+  - una afirmación normativa sin fuente: lo que las guías dicen del SRI y del RIMPE sale de la ficha técnica 2.34, la LRTI (texto del SRI al 20 de junio de 2023), su reglamento y las resoluciones NAC-DGERCGC25-00000014 y -00000017, y cada guía las enlaza. Cuando cambie la norma, se revisan.
 - **Datos que no se publican:**
   - el RUC de SysDevUp;
   - el nombre de quien está detrás: la experiencia se dice sin nombres.
