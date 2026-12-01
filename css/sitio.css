@@ -197,6 +197,7 @@ a:hover{text-decoration-thickness:2px}
 .cierre p{margin:1.1rem auto 2.1rem;font-size:1.15rem;color:var(--sobre-oscuro)}
 .cierre .cierre-alterna{margin:1.6rem 0 0;font-size:1.05rem}
 .cierre .enlace-flecha{color:#fff}
+.claro+.cierre{box-shadow:0 0 0 clamp(36px,6vw,72px) var(--claro)}
 .nota-humana a{color:#fff;font-weight:600}
 
 .seccion-resumen{padding-block:clamp(2.5rem,5vw,4rem) 0}
@@ -384,6 +385,8 @@ a:hover{text-decoration-thickness:2px}
   .marca img{height:46px}
   .acciones .boton{width:100%}
   .pie-grilla{grid-template-columns:1fr}
+  .tabla th,.tabla td{padding:.55rem .35rem}
+  .tabla thead th{letter-spacing:.02em}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

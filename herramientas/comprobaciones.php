@@ -119,7 +119,7 @@ function comprobarTodo(array &$problemas): void
         }
 
         foreach ($html as $otro => $oh) {
-            if (preg_match('#<a class="producto-fila[^"]*" href="' . preg_quote($ruta, '#') . '">.*?<em>(?:desde )?\$([\d.,]+)/(año|mes)</em>#s', $oh, $fila)) {
+            if (preg_match('#<a class="producto-fila[^"]*" href="/?' . preg_quote($ruta, '#') . '">.*?<em>(?:desde )?\$([\d.,]+)/(año|mes)</em>#s', $oh, $fila)) {
                 if (precioNumero($fila[1]) !== $minimo || $fila[2] !== $unidad) {
                     $problemas[] = "$otro: el menú dice \${$fila[1]}/{$fila[2]} para $ruta, y es $m al $unidad";
                 }

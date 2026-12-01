@@ -90,6 +90,13 @@ const SITIO = [
 ];
 
 /*
+ * Páginas que se publican pero no van en el sitemap ni llevan JSON-LD. 404.html es la que sirve el Worker cuando una
+ * ruta no existe (not_found_handling en wrangler.jsonc): lleva noindex y sus enlaces empiezan con «/», porque se
+ * sirve en cualquier ruta, también en una anidada como /guias/algo.
+ */
+const SIN_DATOS = ['404.html'];
+
+/*
  * Cada página publicada. 'tipo' es el tipo de su WebPage; 'producto' existe solo en las páginas que venden un
  * producto con planes, y su nodo Product tiene que estar ya en el HTML.
  */
@@ -405,7 +412,15 @@ foreach (PAGINAS as $archivo => $cfg) {
 }
 
 foreach (glob(RAIZ . '/*.html') as $ruta) {
-    if (!isset(PAGINAS[basename($ruta)])) {
+    if (in_array(basename($ruta), SIN_DATOS, true)) {
+        $h = file_get_contents($ruta);
+        if (!str_contains($h, '<meta name="robots" content="noindex">')) {
+            $problemas[] = basename($ruta) . ': le falta el noindex';
+        }
+        if (preg_match('#\s(?:href|src)="(?!/|https?:|mailto:|tel:|\#)[^"]*"#', $h, $rel)) {
+            $problemas[] = basename($ruta) . ": enlace relativo {$rel[0]}; aquí todos empiezan con «/»";
+        }
+    } elseif (!isset(PAGINAS[basename($ruta)])) {
         $problemas[] = basename($ruta) . ': página sin entrada en PAGINAS';
     }
 }
