@@ -34,93 +34,142 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "@id": "https://sysdevup.com/#organizacion",
-        "name": "SysDevUp",
-        "url": "https://sysdevup.com/",
-        "logo": "https://sysdevup.com/media/img/logo.png",
-        "image": "https://sysdevup.com/media/img/compartir-inicio.jpg",
-        "description": "Facturación electrónica, inventarios, contabilidad, software para consultorios y para servicio técnico, y automatización de procesos en Ecuador.",
-        "telephone": "+593999823447",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Quito",
-            "addressRegion": "Pichincha",
-            "addressCountry": "EC"
-        },
-        "areaServed": {
-            "@type": "Country",
-            "name": "Ecuador"
-        },
-        "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "+593999823447",
-            "contactType": "ventas",
-            "availableLanguage": [
-                "es"
-            ]
-        },
-        "knowsAbout": [
-            "Facturación electrónica en Ecuador",
-            "Control de inventarios para negocios",
-            "Contabilidad para empresas obligadas a llevarla",
-            "Software para empresas de servicio técnico y talleres",
-            "Automatización de procesos",
-            "Software para consultorios médicos"
-        ],
-        "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Servicios de SysDevUp",
-            "itemListElement": [
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "Facturación electrónica",
-                        "url": "https://sysdevup.com/facturacion-electronica"
-                    }
+        "@graph": [
+            {
+                "@type": "ProfessionalService",
+                "@id": "https://sysdevup.com/#organizacion",
+                "name": "SysDevUp",
+                "url": "https://sysdevup.com/",
+                "logo": "https://sysdevup.com/media/img/logo.png",
+                "image": "https://sysdevup.com/media/img/compartir-inicio.jpg",
+                "description": "Facturación electrónica, inventarios, contabilidad, software para consultorios y para servicio técnico, y automatización de procesos en Ecuador.",
+                "telephone": "+593999823447",
+                "email": "soporte@sysdevup.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Quito",
+                    "addressRegion": "Pichincha",
+                    "addressCountry": "EC"
                 },
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "Control de inventarios",
-                        "url": "https://sysdevup.com/control-de-inventarios"
-                    }
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Ecuador"
                 },
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "Sistema contable",
-                        "url": "https://sysdevup.com/sistema-contable"
+                "contactPoint": [
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "ventas",
+                        "telephone": "+593999823447",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    },
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "soporte técnico",
+                        "telephone": "+593999823447",
+                        "email": "soporte@sysdevup.com",
+                        "availableLanguage": [
+                            "es"
+                        ]
                     }
-                },
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "Software para consultorios médicos",
-                        "url": "https://sysdevup.com/software-para-consultorios-medicos"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "Software para servicio técnico y talleres",
-                        "url": "https://sysdevup.com/software-para-servicio-tecnico"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "itemOffered": {
-                        "@type": "Service",
-                        "name": "Automatización de procesos"
-                    }
+                ],
+                "sameAs": [
+                    "https://www.facebook.com/profile.php?id=61591653293172",
+                    "https://www.tiktok.com/@sysdevup"
+                ],
+                "knowsAbout": [
+                    "Facturación electrónica en Ecuador",
+                    "Control de inventarios para negocios",
+                    "Contabilidad para empresas obligadas a llevarla",
+                    "Software para empresas de servicio técnico y talleres",
+                    "Automatización de procesos",
+                    "Software para consultorios médicos"
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Servicios de SysDevUp",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Facturación electrónica",
+                                "url": "https://sysdevup.com/facturacion-electronica"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Control de inventarios",
+                                "url": "https://sysdevup.com/control-de-inventarios"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sistema contable",
+                                "url": "https://sysdevup.com/sistema-contable"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para consultorios médicos",
+                                "url": "https://sysdevup.com/software-para-consultorios-medicos"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para servicio técnico y talleres",
+                                "url": "https://sysdevup.com/software-para-servicio-tecnico"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Automatización de procesos"
+                            }
+                        }
+                    ]
                 }
-            ]
-        }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://sysdevup.com/#sitio",
+                "url": "https://sysdevup.com/",
+                "name": "SysDevUp",
+                "inLanguage": "es-EC",
+                "publisher": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                }
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://sysdevup.com/#pagina",
+                "url": "https://sysdevup.com/",
+                "name": "Facturación Electrónica e Inventarios en Ecuador | SysDevUp",
+                "description": "Facturación electrónica, inventarios, contabilidad, software para consultorios y para servicio técnico, y automatización de procesos en Ecuador.",
+                "inLanguage": "es-EC",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/#sitio"
+                },
+                "primaryImageOfPage": {
+                    "@type": "ImageObject",
+                    "url": "https://sysdevup.com/media/img/compartir-inicio.jpg"
+                },
+                "dateModified": "2026-11-30",
+                "about": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                }
+            }
+        ]
     }
     </script>
 </head>
@@ -354,6 +403,7 @@
                     <address>
                         <span>Quito, Ecuador</span>
                         <a href="tel:+593999823447">+593 99 982 3447</a>
+                        <a href="mailto:soporte@sysdevup.com">soporte@sysdevup.com</a>
                     </address>
                 </div>
                 <div>
@@ -372,6 +422,8 @@
                         <li><a href="#como-empezar">Cómo empezar</a></li>
                         <li><a href="https://sistema.sysdevup.com/" target="_blank" rel="noopener noreferrer">Acceder al sistema</a></li>
                         <li><a href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                        <li><a href="https://www.facebook.com/profile.php?id=61591653293172" target="_blank" rel="noopener noreferrer me">Facebook</a></li>
+                        <li><a href="https://www.tiktok.com/@sysdevup" target="_blank" rel="noopener noreferrer me">TikTok</a></li>
                     </ul>
                 </div>
                 <div>

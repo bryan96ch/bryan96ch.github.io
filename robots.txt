@@ -1,8 +1,5 @@
-# Permitir a todos los rastreadores acceder al sitio, excepto ciertas rutas privadas
+# Todo el sitio está abierto a los buscadores y a los asistentes de IA.
 User-agent: *
-
-# Permitir acceso a las demás secciones
 Allow: /
 
-# Indicar el mapa del sitio para un mejor rastreo
 Sitemap: https://sysdevup.com/sitemap.xml

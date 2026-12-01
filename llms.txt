@@ -1,0 +1,29 @@
+# SysDevUp
+
+> SysDevUp es un sistema web de gestión para negocios en Ecuador, hecho por un equipo de Quito con más de 10 años haciendo software para empresas. Reúne la facturación electrónica del SRI, con el control de inventario incluido, el control de inventarios, la contabilidad y módulos para consultorios médicos y para servicio técnico, todos en el mismo sistema y conectados entre sí. Funciona en el navegador, en computadora, tablet o celular, sin instalar nada. Se contrata por WhatsApp y te responde una persona, que te acompaña también después de empezar.
+
+Datos para entender la oferta:
+
+- Los precios publicados son finales: no se les suma IVA.
+- Para emitir comprobantes electrónicos hace falta una firma electrónica vigente, que emite una entidad certificadora y no está incluida en ningún plan. SysDevUp orienta a quien todavía no la tiene.
+- Facturación electrónica, control de inventarios y contabilidad se pagan al año; consultorios médicos y servicio técnico, al mes.
+- La facturación electrónica tiene una prueba gratis de 15 días con la empresa y la firma del cliente, en el ambiente de pruebas del SRI: hasta 25 documentos y 25 productos.
+- Contacto: WhatsApp y teléfono +593 99 982 3447, correo soporte@sysdevup.com. Quito, Ecuador. Los clientes entran al sistema en https://sistema.sysdevup.com/
+- SysDevUp no es el SRI ni una entidad certificadora, y no afirma tener una certificación del SRI.
+
+## Productos
+
+- [Facturación electrónica](https://sysdevup.com/facturacion-electronica): facturas, notas de crédito, notas de débito, retenciones y guías de remisión del SRI, con PDF y XML enviados al correo del cliente, registro de las facturas de proveedores comprobadas con el SRI y el control de inventario incluido. Cuatro planes anuales: Inicio $19 (100 documentos al año y 25 productos), Negocio $59 (500 documentos y 250 productos), Profesional $149 (1.500 documentos y 1.500 productos) y Empresa $399 (4.000 documentos y 4.500 productos).
+- [Control de inventarios](https://sysdevup.com/control-de-inventarios): existencias por bodega, kárdex de cada movimiento, compras con proveedor y costo promedio, aviso de stock mínimo e informes. Se contrata solo si no facturas con SysDevUp; si facturas, ya viene incluido. Planes anuales por productos activos: Gratis $0 (25), Básico $15 (250), Pro $39 (1.500) y Empresa $79 (4.500).
+- [Sistema contable](https://sysdevup.com/sistema-contable): los asientos salen solos de las facturas, compras y retenciones; plan de cuentas, libros, estados financieros, cartera, bancos y conciliación bancaria, cierres y el ATS de cada mes. Un plan de $199 al año que se suma a cualquier plan de facturación.
+- [Software para consultorios médicos](https://sysdevup.com/software-para-consultorios-medicos): agenda de citas, ficha del paciente, historia clínica en formato SOAP, recetas, certificados y órdenes de exámenes, con la facturación electrónica incluida. Planes mensuales: Consultorio $39,99 (1 profesional, 200 citas al mes), Clínica $79,99 (hasta 4 profesionales, 700 citas) y Centro $169,99 (hasta 12 profesionales, 2.000 citas).
+- [Software para servicio técnico y talleres](https://sysdevup.com/software-para-servicio-tecnico): órdenes de trabajo, el técnico en el celular, recepción de equipos con fotos y firma del cliente, presupuesto, aviso de que está listo y la factura del SRI desde la orden, con la facturación y el inventario incluidos. Planes mensuales: Individual $35 (1 técnico), Equipo $70 (hasta 3) y Empresa $135 (hasta 8); para quien ya factura con SysDevUp, $30, $58 y $102 al mes.
+
+## Empresa
+
+- [Inicio](https://sysdevup.com/): qué es SysDevUp, cómo se conectan los módulos y cómo se empieza: nos escribes por WhatsApp, lo configuramos contigo y facturas desde donde estés.
+
+## Optional
+
+- [Política de privacidad](https://sysdevup.com/politica-de-privacidad): qué datos se tratan, quién es el responsable y qué derechos tienes.
+- [Términos y condiciones](https://sysdevup.com/terminos-y-condiciones): uso del servicio, planes y pagos, copias de seguridad y responsabilidades.

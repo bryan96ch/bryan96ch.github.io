@@ -23,134 +23,6 @@
     <link rel="icon" type="image/png" href="media/img/icono.png">
     <title>Software para Servicio Técnico y Talleres | SysDevUp</title>
     <link rel="canonical" href="https://sysdevup.com/software-para-servicio-tecnico">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Product",
-        "name": "Servicio Técnico SysDevUp",
-        "description": "Software para servicio técnico y talleres: solicitudes, cotizaciones, órdenes de trabajo, agenda de técnicos, el técnico en el celular con fotos y firma del cliente; en el taller, la recepción de equipos con fotos y firma, el presupuesto, el aviso de que está listo y la entrega; y la factura electrónica del SRI desde la orden.",
-        "brand": {
-            "@type": "Organization",
-            "@id": "https://sysdevup.com/#organizacion",
-            "name": "SysDevUp"
-        },
-        "offers": {
-            "@type": "AggregateOffer",
-            "lowPrice": "30",
-            "highPrice": "135",
-            "priceCurrency": "USD",
-            "offerCount": "6",
-            "offers": [
-                {
-                    "@type": "Offer",
-                    "name": "Plan Individual",
-                    "description": "1 técnico, con la Facturación Negocio (500 comprobantes al año) e inventario de hasta 250 productos incluidos.",
-                    "price": "35",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "35",
-                        "priceCurrency": "USD",
-                        "unitCode": "MON",
-                        "unitText": "mes"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Plan Equipo",
-                    "description": "Hasta 3 técnicos, con la Facturación Profesional (1.500 comprobantes al año) e inventario de hasta 1.500 productos incluidos.",
-                    "price": "70",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "70",
-                        "priceCurrency": "USD",
-                        "unitCode": "MON",
-                        "unitText": "mes"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Plan Empresa",
-                    "description": "Hasta 8 técnicos, con la Facturación Empresa (4.000 comprobantes al año) e inventario de hasta 4.500 productos incluidos.",
-                    "price": "135",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "135",
-                        "priceCurrency": "USD",
-                        "unitCode": "MON",
-                        "unitText": "mes"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Plan Individual sin facturación",
-                    "description": "1 técnico, para quien ya factura con SysDevUp: sin la facturación ni el inventario.",
-                    "price": "30",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "30",
-                        "priceCurrency": "USD",
-                        "unitCode": "MON",
-                        "unitText": "mes"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Plan Equipo sin facturación",
-                    "description": "Hasta 3 técnicos, para quien ya factura con SysDevUp: sin la facturación ni el inventario.",
-                    "price": "58",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "58",
-                        "priceCurrency": "USD",
-                        "unitCode": "MON",
-                        "unitText": "mes"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Plan Empresa sin facturación",
-                    "description": "Hasta 8 técnicos, para quien ya factura con SysDevUp: sin la facturación ni el inventario.",
-                    "price": "102",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "102",
-                        "priceCurrency": "USD",
-                        "unitCode": "MON",
-                        "unitText": "mes"
-                    }
-                }
-            ]
-        },
-        "image": "https://sysdevup.com/media/img/compartir-software-para-servicio-tecnico.jpg",
-        "url": "https://sysdevup.com/software-para-servicio-tecnico"
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Inicio",
-                "item": "https://sysdevup.com/"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Servicio técnico",
-                "item": "https://sysdevup.com/software-para-servicio-tecnico"
-            }
-        ]
-    }
-    </script>
     <meta name="theme-color" content="#071a33">
     <link rel="preload" href="fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -158,87 +30,364 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
+        "@graph": [
             {
-                "@type": "Question",
-                "name": "¿La facturación electrónica está incluida?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí. Cada plan trae uno de nuestros planes de facturación, con su inventario: Individual trae el Negocio, Equipo trae el Profesional y Empresa trae el Empresa. Como se pagan por mes, los comprobantes se reparten por mes: los 500 al año del Negocio son 42 al mes; los 1.500 del Profesional, 125, y los 4.000 del Empresa, 334. La factura sale de la misma orden, con lo que se cobra ya cargado, y le llega a tu cliente por correo. Lo único que tienes que conseguir por tu cuenta es la firma electrónica, que la emite una entidad certificadora."
+                "@type": "ProfessionalService",
+                "@id": "https://sysdevup.com/#organizacion",
+                "name": "SysDevUp",
+                "url": "https://sysdevup.com/",
+                "logo": "https://sysdevup.com/media/img/logo.png",
+                "image": "https://sysdevup.com/media/img/compartir-inicio.jpg",
+                "description": "Facturación electrónica, inventarios, contabilidad, software para consultorios y para servicio técnico, y automatización de procesos en Ecuador.",
+                "telephone": "+593999823447",
+                "email": "soporte@sysdevup.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Quito",
+                    "addressRegion": "Pichincha",
+                    "addressCountry": "EC"
+                },
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Ecuador"
+                },
+                "contactPoint": [
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "ventas",
+                        "telephone": "+593999823447",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    },
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "soporte técnico",
+                        "telephone": "+593999823447",
+                        "email": "soporte@sysdevup.com",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    }
+                ],
+                "sameAs": [
+                    "https://www.facebook.com/profile.php?id=61591653293172",
+                    "https://www.tiktok.com/@sysdevup"
+                ],
+                "knowsAbout": [
+                    "Facturación electrónica en Ecuador",
+                    "Control de inventarios para negocios",
+                    "Contabilidad para empresas obligadas a llevarla",
+                    "Software para empresas de servicio técnico y talleres",
+                    "Automatización de procesos",
+                    "Software para consultorios médicos"
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Servicios de SysDevUp",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Facturación electrónica",
+                                "url": "https://sysdevup.com/facturacion-electronica"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Control de inventarios",
+                                "url": "https://sysdevup.com/control-de-inventarios"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sistema contable",
+                                "url": "https://sysdevup.com/sistema-contable"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para consultorios médicos",
+                                "url": "https://sysdevup.com/software-para-consultorios-medicos"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para servicio técnico y talleres",
+                                "url": "https://sysdevup.com/software-para-servicio-tecnico"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Automatización de procesos"
+                            }
+                        }
+                    ]
                 }
             },
             {
-                "@type": "Question",
-                "name": "Ya facturo con SysDevUp. ¿Tengo que pagar la facturación otra vez?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No. Cada plan tiene una versión sin la facturación ni el inventario, para quien ya los tiene con nosotros: $30, $58 y $102 al mes."
+                "@type": "WebSite",
+                "@id": "https://sysdevup.com/#sitio",
+                "url": "https://sysdevup.com/",
+                "name": "SysDevUp",
+                "inLanguage": "es-EC",
+                "publisher": {
+                    "@id": "https://sysdevup.com/#organizacion"
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿Sirve si el cliente me trae el equipo al local?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí. Recibes el equipo en el mostrador con su comprobante y su etiqueta, el técnico lo repara, le pides al cliente que apruebe el presupuesto, le avisas cuando está listo y se lo entregas con su firma. Sirve para talleres de bicicletas, motos, celulares, computadoras o electrodomésticos, y eliges si trabajas solo en el taller, solo a domicilio o las dos cosas."
+                "@type": "WebPage",
+                "@id": "https://sysdevup.com/software-para-servicio-tecnico#pagina",
+                "url": "https://sysdevup.com/software-para-servicio-tecnico",
+                "name": "Software para Servicio Técnico y Talleres | SysDevUp",
+                "description": "Software para servicio técnico y talleres en Ecuador desde $35 al mes, con facturación electrónica e inventario incluidos. Órdenes de trabajo, el técnico en el celular, recepción de equipos con fotos y firma, presupuesto, aviso de que está listo y la factura del SRI desde la orden.",
+                "inLanguage": "es-EC",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/#sitio"
+                },
+                "primaryImageOfPage": {
+                    "@type": "ImageObject",
+                    "url": "https://sysdevup.com/media/img/compartir-software-para-servicio-tecnico.jpg"
+                },
+                "dateModified": "2026-11-30",
+                "mainEntity": {
+                    "@id": "https://sysdevup.com/software-para-servicio-tecnico#producto"
+                },
+                "breadcrumb": {
+                    "@id": "https://sysdevup.com/software-para-servicio-tecnico#migas"
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿Qué pasa si el cliente no aprueba el presupuesto?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "La orden se termina sin reparar y el equipo queda listo para retirar: solo queda por cobrar el diagnóstico, si lo cobras. Si al desarmar aparece otro daño, lo agregas y vuelves a pedir la aprobación, y queda anotado el total de antes y el nuevo."
+                "@type": "Product",
+                "@id": "https://sysdevup.com/software-para-servicio-tecnico#producto",
+                "additionalType": "https://schema.org/SoftwareApplication",
+                "name": "Servicio Técnico SysDevUp",
+                "description": "Software para servicio técnico y talleres: solicitudes, cotizaciones, órdenes de trabajo, agenda de técnicos, el técnico en el celular con fotos y firma del cliente; en el taller, la recepción de equipos con fotos y firma, el presupuesto, el aviso de que está listo y la entrega; y la factura electrónica del SRI desde la orden.",
+                "category": "Software para servicio técnico",
+                "brand": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                },
+                "manufacturer": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                },
+                "audience": {
+                    "@type": "BusinessAudience",
+                    "audienceType": "Empresas de servicio técnico y talleres en Ecuador, con técnicos a domicilio o en el local"
+                },
+                "image": "https://sysdevup.com/media/img/compartir-software-para-servicio-tecnico.jpg",
+                "url": "https://sysdevup.com/software-para-servicio-tecnico",
+                "offers": {
+                    "@type": "AggregateOffer",
+                    "lowPrice": "30",
+                    "highPrice": "135",
+                    "priceCurrency": "USD",
+                    "offerCount": "6",
+                    "offers": [
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Individual",
+                            "description": "1 técnico, con la Facturación Negocio (500 comprobantes al año) e inventario de hasta 250 productos incluidos.",
+                            "price": "35",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "35",
+                                "priceCurrency": "USD",
+                                "unitCode": "MON",
+                                "unitText": "mes"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Equipo",
+                            "description": "Hasta 3 técnicos, con la Facturación Profesional (1.500 comprobantes al año) e inventario de hasta 1.500 productos incluidos.",
+                            "price": "70",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "70",
+                                "priceCurrency": "USD",
+                                "unitCode": "MON",
+                                "unitText": "mes"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Empresa",
+                            "description": "Hasta 8 técnicos, con la Facturación Empresa (4.000 comprobantes al año) e inventario de hasta 4.500 productos incluidos.",
+                            "price": "135",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "135",
+                                "priceCurrency": "USD",
+                                "unitCode": "MON",
+                                "unitText": "mes"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Individual sin facturación",
+                            "description": "1 técnico, para quien ya factura con SysDevUp: sin la facturación ni el inventario.",
+                            "price": "30",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "30",
+                                "priceCurrency": "USD",
+                                "unitCode": "MON",
+                                "unitText": "mes"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Equipo sin facturación",
+                            "description": "Hasta 3 técnicos, para quien ya factura con SysDevUp: sin la facturación ni el inventario.",
+                            "price": "58",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "58",
+                                "priceCurrency": "USD",
+                                "unitCode": "MON",
+                                "unitText": "mes"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Empresa sin facturación",
+                            "description": "Hasta 8 técnicos, para quien ya factura con SysDevUp: sin la facturación ni el inventario.",
+                            "price": "102",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "102",
+                                "priceCurrency": "USD",
+                                "unitCode": "MON",
+                                "unitText": "mes"
+                            }
+                        }
+                    ]
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿Y si el cliente dice que el daño no estaba?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Al recibir el equipo anotas cómo llega y tomas fotos, y el cliente firma. Queda en la orden y en el comprobante de recepción que se lleva."
-                }
+                "@type": "BreadcrumbList",
+                "@id": "https://sysdevup.com/software-para-servicio-tecnico#migas",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Inicio",
+                        "item": "https://sysdevup.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Servicio técnico",
+                        "item": "https://sysdevup.com/software-para-servicio-tecnico"
+                    }
+                ]
             },
             {
-                "@type": "Question",
-                "name": "¿Qué pasa con los equipos que nadie retira?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "El tablero te muestra cuántos días lleva cada uno esperando y cuándo le avisaste por última vez, y desde ahí le reenvías el aviso. Los días que das para retirar y tus condiciones salen impresos en el comprobante de recepción."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Mis técnicos tienen que instalar una aplicación?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No. Entran desde el navegador del celular, con su usuario, y ven solo sus trabajos. Nunca ven los costos de la empresa."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Qué pasa si el técnico se queda sin señal?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Lo que escribe se guarda en el celular y no se pierde al recargar la página. Lo que no alcanzó a subir se reintenta cuando vuelve la señal, sin duplicarse. Para subir sí necesita conexión."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿El sistema sigue a mis técnicos en el mapa?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No. Toma la ubicación solo cuando el técnico marca que llegó y que se fue, y solo si el teléfono le da permiso. Nunca durante el día, y en el taller no la pide."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Le avisa al cliente por WhatsApp?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Por correo: si el cliente tiene uno, le llegan solos el comprobante de recepción, el presupuesto, el aviso de que su equipo está listo y el acta. Al que no tiene correo lo llamas, y anotas en el sistema que ya le avisaste."
-                }
+                "@type": "FAQPage",
+                "@id": "https://sysdevup.com/software-para-servicio-tecnico#preguntas",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/software-para-servicio-tecnico#pagina"
+                },
+                "inLanguage": "es-EC",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "¿La facturación electrónica está incluida?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Cada plan trae uno de nuestros planes de facturación, con su inventario: Individual trae el Negocio, Equipo trae el Profesional y Empresa trae el Empresa. Como se pagan por mes, los comprobantes se reparten por mes: los 500 al año del Negocio son 42 al mes; los 1.500 del Profesional, 125, y los 4.000 del Empresa, 334. La factura sale de la misma orden, con lo que se cobra ya cargado, y le llega a tu cliente por correo. Lo único que tienes que conseguir por tu cuenta es la firma electrónica, que la emite una entidad certificadora."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Ya facturo con SysDevUp. ¿Tengo que pagar la facturación otra vez?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. Cada plan tiene una versión sin la facturación ni el inventario, para quien ya los tiene con nosotros: $30, $58 y $102 al mes."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Sirve si el cliente me trae el equipo al local?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Recibes el equipo en el mostrador con su comprobante y su etiqueta, el técnico lo repara, le pides al cliente que apruebe el presupuesto, le avisas cuando está listo y se lo entregas con su firma. Sirve para talleres de bicicletas, motos, celulares, computadoras o electrodomésticos, y eliges si trabajas solo en el taller, solo a domicilio o las dos cosas."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué pasa si el cliente no aprueba el presupuesto?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "La orden se termina sin reparar y el equipo queda listo para retirar: solo queda por cobrar el diagnóstico, si lo cobras. Si al desarmar aparece otro daño, lo agregas y vuelves a pedir la aprobación, y queda anotado el total de antes y el nuevo."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Y si el cliente dice que el daño no estaba?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Al recibir el equipo anotas cómo llega y tomas fotos, y el cliente firma. Queda en la orden y en el comprobante de recepción que se lleva."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué pasa con los equipos que nadie retira?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "El tablero te muestra cuántos días lleva cada uno esperando y cuándo le avisaste por última vez, y desde ahí le reenvías el aviso. Los días que das para retirar y tus condiciones salen impresos en el comprobante de recepción."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Mis técnicos tienen que instalar una aplicación?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. Entran desde el navegador del celular, con su usuario, y ven solo sus trabajos. Nunca ven los costos de la empresa."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué pasa si el técnico se queda sin señal?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Lo que escribe se guarda en el celular y no se pierde al recargar la página. Lo que no alcanzó a subir se reintenta cuando vuelve la señal, sin duplicarse. Para subir sí necesita conexión."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿El sistema sigue a mis técnicos en el mapa?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. Toma la ubicación solo cuando el técnico marca que llegó y que se fue, y solo si el teléfono le da permiso. Nunca durante el día, y en el taller no la pide."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Le avisa al cliente por WhatsApp?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Por correo: si el cliente tiene uno, le llegan solos el comprobante de recepción, el presupuesto, el aviso de que su equipo está listo y el acta. Al que no tiene correo lo llamas, y anotas en el sistema que ya le avisaste."
+                        }
+                    }
+                ]
             }
         ]
     }
@@ -454,6 +603,7 @@
                     <address>
                         <span>Quito, Ecuador</span>
                         <a href="tel:+593999823447">+593 99 982 3447</a>
+                        <a href="mailto:soporte@sysdevup.com">soporte@sysdevup.com</a>
                     </address>
                 </div>
                 <div>
@@ -472,6 +622,8 @@
                         <li><a href="./#como-empezar">Cómo empezar</a></li>
                         <li><a href="https://sistema.sysdevup.com/" target="_blank" rel="noopener noreferrer">Acceder al sistema</a></li>
                         <li><a href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                        <li><a href="https://www.facebook.com/profile.php?id=61591653293172" target="_blank" rel="noopener noreferrer me">Facebook</a></li>
+                        <li><a href="https://www.tiktok.com/@sysdevup" target="_blank" rel="noopener noreferrer me">TikTok</a></li>
                     </ul>
                 </div>
                 <div>

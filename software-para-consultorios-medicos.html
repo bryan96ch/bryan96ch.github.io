@@ -23,92 +23,6 @@
     <link rel="icon" type="image/png" href="media/img/icono.png">
     <title>Software para Consultorios Médicos en Ecuador | SysDevUp</title>
     <link rel="canonical" href="https://sysdevup.com/software-para-consultorios-medicos">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Product",
-        "name": "Gestión Clínica SysDevUp",
-        "description": "Software para consultorios médicos: agenda de citas, ficha del paciente, historia clínica en formato SOAP con diagnóstico CIE-10, recetas en PDF y recordatorios por correo.",
-        "brand": {
-            "@type": "Organization",
-            "@id": "https://sysdevup.com/#organizacion",
-            "name": "SysDevUp"
-        },
-        "offers": {
-            "@type": "AggregateOffer",
-            "lowPrice": "39.99",
-            "highPrice": "169.99",
-            "priceCurrency": "USD",
-            "offerCount": "3",
-            "offers": [
-                {
-                    "@type": "Offer",
-                    "name": "Plan Consultorio",
-                    "description": "1 profesional y hasta 200 citas al mes, con facturación electrónica incluida.",
-                    "price": "39.99",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "39.99",
-                        "priceCurrency": "USD",
-                        "unitCode": "MON",
-                        "unitText": "mes"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Plan Clínica",
-                    "description": "Hasta 4 profesionales y 700 citas al mes, con facturación electrónica incluida.",
-                    "price": "79.99",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "79.99",
-                        "priceCurrency": "USD",
-                        "unitCode": "MON",
-                        "unitText": "mes"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Plan Centro",
-                    "description": "Hasta 12 profesionales y 2.000 citas al mes, con facturación electrónica incluida.",
-                    "price": "169.99",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "169.99",
-                        "priceCurrency": "USD",
-                        "unitCode": "MON",
-                        "unitText": "mes"
-                    }
-                }
-            ]
-        },
-        "image": "https://sysdevup.com/media/img/compartir-software-para-consultorios-medicos.jpg",
-        "url": "https://sysdevup.com/software-para-consultorios-medicos"
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Inicio",
-                "item": "https://sysdevup.com/"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Consultorios médicos",
-                "item": "https://sysdevup.com/software-para-consultorios-medicos"
-            }
-        ]
-    }
-    </script>
     <meta name="theme-color" content="#071a33">
     <link rel="preload" href="fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -116,71 +30,306 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
+        "@graph": [
             {
-                "@type": "Question",
-                "name": "¿La facturación electrónica está incluida?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No necesitas contratarla aparte: viene incluida en los tres planes. Desde la consulta abres la factura con el paciente ya elegido como cliente, sin volver a cargar sus datos. Lo único que tienes que conseguir por tu cuenta es la firma electrónica, que es personal y la emite una entidad certificadora."
+                "@type": "ProfessionalService",
+                "@id": "https://sysdevup.com/#organizacion",
+                "name": "SysDevUp",
+                "url": "https://sysdevup.com/",
+                "logo": "https://sysdevup.com/media/img/logo.png",
+                "image": "https://sysdevup.com/media/img/compartir-inicio.jpg",
+                "description": "Facturación electrónica, inventarios, contabilidad, software para consultorios y para servicio técnico, y automatización de procesos en Ecuador.",
+                "telephone": "+593999823447",
+                "email": "soporte@sysdevup.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Quito",
+                    "addressRegion": "Pichincha",
+                    "addressCountry": "EC"
+                },
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Ecuador"
+                },
+                "contactPoint": [
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "ventas",
+                        "telephone": "+593999823447",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    },
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "soporte técnico",
+                        "telephone": "+593999823447",
+                        "email": "soporte@sysdevup.com",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    }
+                ],
+                "sameAs": [
+                    "https://www.facebook.com/profile.php?id=61591653293172",
+                    "https://www.tiktok.com/@sysdevup"
+                ],
+                "knowsAbout": [
+                    "Facturación electrónica en Ecuador",
+                    "Control de inventarios para negocios",
+                    "Contabilidad para empresas obligadas a llevarla",
+                    "Software para empresas de servicio técnico y talleres",
+                    "Automatización de procesos",
+                    "Software para consultorios médicos"
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Servicios de SysDevUp",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Facturación electrónica",
+                                "url": "https://sysdevup.com/facturacion-electronica"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Control de inventarios",
+                                "url": "https://sysdevup.com/control-de-inventarios"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sistema contable",
+                                "url": "https://sysdevup.com/sistema-contable"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para consultorios médicos",
+                                "url": "https://sysdevup.com/software-para-consultorios-medicos"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para servicio técnico y talleres",
+                                "url": "https://sysdevup.com/software-para-servicio-tecnico"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Automatización de procesos"
+                            }
+                        }
+                    ]
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿Este plan se cobra por mes o por año?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Por mes, con la facturación electrónica ya incluida y el control de inventarios gratuito, hasta 25 productos. Si necesitas más productos, el plan de inventarios se cobra por año."
+                "@type": "WebSite",
+                "@id": "https://sysdevup.com/#sitio",
+                "url": "https://sysdevup.com/",
+                "name": "SysDevUp",
+                "inLanguage": "es-EC",
+                "publisher": {
+                    "@id": "https://sysdevup.com/#organizacion"
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿Cuántos pacientes puedo tener?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Los que necesites. No hay tope de pacientes en ningún plan. Lo que cambia entre planes es cuántos profesionales atienden y cuántas citas puedes agendar al mes."
+                "@type": "WebPage",
+                "@id": "https://sysdevup.com/software-para-consultorios-medicos#pagina",
+                "url": "https://sysdevup.com/software-para-consultorios-medicos",
+                "name": "Software para Consultorios Médicos en Ecuador | SysDevUp",
+                "description": "Software para consultorios médicos en Ecuador desde $39,99 al mes, con facturación electrónica incluida. Agenda de citas, ficha del paciente, historia clínica en formato SOAP, recetas, certificados y órdenes de exámenes.",
+                "inLanguage": "es-EC",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/#sitio"
+                },
+                "primaryImageOfPage": {
+                    "@type": "ImageObject",
+                    "url": "https://sysdevup.com/media/img/compartir-software-para-consultorios-medicos.jpg"
+                },
+                "dateModified": "2026-11-30",
+                "mainEntity": {
+                    "@id": "https://sysdevup.com/software-para-consultorios-medicos#producto"
+                },
+                "breadcrumb": {
+                    "@id": "https://sysdevup.com/software-para-consultorios-medicos#migas"
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿Se puede borrar una historia clínica?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No, y es a propósito. Una consulta se corrige mientras está abierta; una vez cerrada queda firme y se enmienda registrando otra consulta. Así el historial del paciente queda completo, que es lo que protege al paciente y al profesional."
+                "@type": "Product",
+                "@id": "https://sysdevup.com/software-para-consultorios-medicos#producto",
+                "additionalType": "https://schema.org/SoftwareApplication",
+                "name": "Gestión Clínica SysDevUp",
+                "description": "Software para consultorios médicos: agenda de citas, ficha del paciente, historia clínica en formato SOAP con diagnóstico CIE-10, recetas en PDF y recordatorios por correo.",
+                "category": "Software para consultorios médicos",
+                "brand": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                },
+                "manufacturer": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                },
+                "audience": {
+                    "@type": "BusinessAudience",
+                    "audienceType": "Profesionales de la salud, consultorios y centros médicos en Ecuador"
+                },
+                "image": "https://sysdevup.com/media/img/compartir-software-para-consultorios-medicos.jpg",
+                "url": "https://sysdevup.com/software-para-consultorios-medicos",
+                "offers": {
+                    "@type": "AggregateOffer",
+                    "lowPrice": "39.99",
+                    "highPrice": "169.99",
+                    "priceCurrency": "USD",
+                    "offerCount": "3",
+                    "offers": [
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Consultorio",
+                            "description": "1 profesional y hasta 200 citas al mes, con facturación electrónica incluida.",
+                            "price": "39.99",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "39.99",
+                                "priceCurrency": "USD",
+                                "unitCode": "MON",
+                                "unitText": "mes"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Clínica",
+                            "description": "Hasta 4 profesionales y 700 citas al mes, con facturación electrónica incluida.",
+                            "price": "79.99",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "79.99",
+                                "priceCurrency": "USD",
+                                "unitCode": "MON",
+                                "unitText": "mes"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Centro",
+                            "description": "Hasta 12 profesionales y 2.000 citas al mes, con facturación electrónica incluida.",
+                            "price": "169.99",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "169.99",
+                                "priceCurrency": "USD",
+                                "unitCode": "MON",
+                                "unitText": "mes"
+                            }
+                        }
+                    ]
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿El recordatorio de la cita llega por WhatsApp?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Hoy llega por correo, automáticamente la tarde anterior a la cita. El aviso por WhatsApp está en preparación."
-                }
+                "@type": "BreadcrumbList",
+                "@id": "https://sysdevup.com/software-para-consultorios-medicos#migas",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Inicio",
+                        "item": "https://sysdevup.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Consultorios médicos",
+                        "item": "https://sysdevup.com/software-para-consultorios-medicos"
+                    }
+                ]
             },
             {
-                "@type": "Question",
-                "name": "¿Qué lleva la receta que imprime el sistema?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Lo que pide la norma ecuatoriana: tus datos con cédula y registro profesional, la fecha, los datos del paciente, el diagnóstico, y de cada medicamento el nombre genérico, la dosis, la vía, la frecuencia y la duración, además de la numeración y un código de verificación."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Traen el catálogo CIE-10 completo?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "El sistema viene con los códigos más usados en consulta general, listos para usar desde el primer día. Si tu especialidad necesita otros, o quieres el listado oficial completo, lo cargamos nosotros sin costo."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Hay portal para que el paciente vea su historial?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Todavía no. Hoy la historia clínica la consulta el profesional desde el sistema, y las recetas y resultados se le envían al paciente por correo."
-                }
+                "@type": "FAQPage",
+                "@id": "https://sysdevup.com/software-para-consultorios-medicos#preguntas",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/software-para-consultorios-medicos#pagina"
+                },
+                "inLanguage": "es-EC",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "¿La facturación electrónica está incluida?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No necesitas contratarla aparte: viene incluida en los tres planes. Desde la consulta abres la factura con el paciente ya elegido como cliente, sin volver a cargar sus datos. Lo único que tienes que conseguir por tu cuenta es la firma electrónica, que es personal y la emite una entidad certificadora."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Este plan se cobra por mes o por año?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Por mes, con la facturación electrónica ya incluida y el control de inventarios gratuito, hasta 25 productos. Si necesitas más productos, el plan de inventarios se cobra por año."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Cuántos pacientes puedo tener?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Los que necesites. No hay tope de pacientes en ningún plan. Lo que cambia entre planes es cuántos profesionales atienden y cuántas citas puedes agendar al mes."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Se puede borrar una historia clínica?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No, y es a propósito. Una consulta se corrige mientras está abierta; una vez cerrada queda firme y se enmienda registrando otra consulta. Así el historial del paciente queda completo, que es lo que protege al paciente y al profesional."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿El recordatorio de la cita llega por WhatsApp?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Hoy llega por correo, automáticamente la tarde anterior a la cita. El aviso por WhatsApp está en preparación."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué lleva la receta que imprime el sistema?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Lo que pide la norma ecuatoriana: tus datos con cédula y registro profesional, la fecha, los datos del paciente, el diagnóstico, y de cada medicamento el nombre genérico, la dosis, la vía, la frecuencia y la duración, además de la numeración y un código de verificación."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Traen el catálogo CIE-10 completo?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "El sistema viene con los códigos más usados en consulta general, listos para usar desde el primer día. Si tu especialidad necesita otros, o quieres el listado oficial completo, lo cargamos nosotros sin costo."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Hay portal para que el paciente vea su historial?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Todavía no. Hoy la historia clínica la consulta el profesional desde el sistema, y las recetas y resultados se le envían al paciente por correo."
+                        }
+                    }
+                ]
             }
         ]
     }
@@ -389,6 +538,7 @@
                     <address>
                         <span>Quito, Ecuador</span>
                         <a href="tel:+593999823447">+593 99 982 3447</a>
+                        <a href="mailto:soporte@sysdevup.com">soporte@sysdevup.com</a>
                     </address>
                 </div>
                 <div>
@@ -407,6 +557,8 @@
                         <li><a href="./#como-empezar">Cómo empezar</a></li>
                         <li><a href="https://sistema.sysdevup.com/" target="_blank" rel="noopener noreferrer">Acceder al sistema</a></li>
                         <li><a href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                        <li><a href="https://www.facebook.com/profile.php?id=61591653293172" target="_blank" rel="noopener noreferrer me">Facebook</a></li>
+                        <li><a href="https://www.tiktok.com/@sysdevup" target="_blank" rel="noopener noreferrer me">TikTok</a></li>
                     </ul>
                 </div>
                 <div>

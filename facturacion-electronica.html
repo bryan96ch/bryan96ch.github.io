@@ -23,106 +23,6 @@
     <link rel="icon" type="image/png" href="media/img/icono.png">
     <title>Facturación Electrónica en Ecuador desde $19/año | SysDevUp</title>
     <link rel="canonical" href="https://sysdevup.com/facturacion-electronica">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Product",
-        "name": "Sistema de Facturación Electrónica SysDevUp",
-        "description": "Sistema de facturación electrónica para emitir y administrar comprobantes electrónicos en Ecuador.",
-        "brand": {
-            "@type": "Organization",
-            "@id": "https://sysdevup.com/#organizacion",
-            "name": "SysDevUp"
-        },
-        "offers": {
-            "@type": "AggregateOffer",
-            "lowPrice": "19",
-            "highPrice": "399",
-            "priceCurrency": "USD",
-            "offerCount": "4",
-            "offers": [
-                {
-                    "@type": "Offer",
-                    "name": "Plan Inicio",
-                    "description": "Hasta 100 documentos al año e inventario de hasta 25 productos.",
-                    "price": "19",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "19",
-                        "priceCurrency": "USD",
-                        "unitCode": "ANN",
-                        "unitText": "año"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Plan Negocio",
-                    "description": "Hasta 500 documentos al año e inventario de hasta 250 productos.",
-                    "price": "59",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "59",
-                        "priceCurrency": "USD",
-                        "unitCode": "ANN",
-                        "unitText": "año"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Plan Profesional",
-                    "description": "Hasta 1.500 documentos al año e inventario de hasta 1.500 productos.",
-                    "price": "149",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "149",
-                        "priceCurrency": "USD",
-                        "unitCode": "ANN",
-                        "unitText": "año"
-                    }
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Plan Empresa",
-                    "description": "Hasta 4.000 documentos al año e inventario de hasta 4.500 productos.",
-                    "price": "399",
-                    "priceCurrency": "USD",
-                    "priceSpecification": {
-                        "@type": "UnitPriceSpecification",
-                        "price": "399",
-                        "priceCurrency": "USD",
-                        "unitCode": "ANN",
-                        "unitText": "año"
-                    }
-                }
-            ]
-        },
-        "image": "https://sysdevup.com/media/img/compartir-facturacion-electronica.jpg",
-        "url": "https://sysdevup.com/facturacion-electronica"
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Inicio",
-                "item": "https://sysdevup.com/"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Facturación Electrónica",
-                "item": "https://sysdevup.com/facturacion-electronica"
-            }
-        ]
-    }
-    </script>
     <meta name="theme-color" content="#071a33">
     <link rel="preload" href="fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -130,159 +30,408 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
+        "@graph": [
             {
-                "@type": "Question",
-                "name": "¿Qué necesito para emitir comprobantes electrónicos en Ecuador?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Necesitas una firma electrónica vigente. La firma no está incluida en los planes de SysDevUp: si ya tienes una, puedes utilizarla; si necesitas obtenerla o renovarla, te orientamos durante el proceso."
+                "@type": "ProfessionalService",
+                "@id": "https://sysdevup.com/#organizacion",
+                "name": "SysDevUp",
+                "url": "https://sysdevup.com/",
+                "logo": "https://sysdevup.com/media/img/logo.png",
+                "image": "https://sysdevup.com/media/img/compartir-inicio.jpg",
+                "description": "Facturación electrónica, inventarios, contabilidad, software para consultorios y para servicio técnico, y automatización de procesos en Ecuador.",
+                "telephone": "+593999823447",
+                "email": "soporte@sysdevup.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Quito",
+                    "addressRegion": "Pichincha",
+                    "addressCountry": "EC"
+                },
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Ecuador"
+                },
+                "contactPoint": [
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "ventas",
+                        "telephone": "+593999823447",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    },
+                    {
+                        "@type": "ContactPoint",
+                        "contactType": "soporte técnico",
+                        "telephone": "+593999823447",
+                        "email": "soporte@sysdevup.com",
+                        "availableLanguage": [
+                            "es"
+                        ]
+                    }
+                ],
+                "sameAs": [
+                    "https://www.facebook.com/profile.php?id=61591653293172",
+                    "https://www.tiktok.com/@sysdevup"
+                ],
+                "knowsAbout": [
+                    "Facturación electrónica en Ecuador",
+                    "Control de inventarios para negocios",
+                    "Contabilidad para empresas obligadas a llevarla",
+                    "Software para empresas de servicio técnico y talleres",
+                    "Automatización de procesos",
+                    "Software para consultorios médicos"
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Servicios de SysDevUp",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Facturación electrónica",
+                                "url": "https://sysdevup.com/facturacion-electronica"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Control de inventarios",
+                                "url": "https://sysdevup.com/control-de-inventarios"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sistema contable",
+                                "url": "https://sysdevup.com/sistema-contable"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para consultorios médicos",
+                                "url": "https://sysdevup.com/software-para-consultorios-medicos"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Software para servicio técnico y talleres",
+                                "url": "https://sysdevup.com/software-para-servicio-tecnico"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Automatización de procesos"
+                            }
+                        }
+                    ]
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿Puedo probarlo antes de contratar?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí. Te abrimos una prueba gratis de 15 días con tu empresa y tu firma electrónica, en el ambiente de pruebas del SRI: emites los cinco tipos de comprobante, el SRI los autoriza igual que en producción, aunque sin validez tributaria, y el PDF llega al correo. Incluye hasta 25 documentos y 25 productos. Si decides contratar, sigues con la misma cuenta, con tus clientes y productos ya cargados, y pasas a producción. Si todavía no tienes firma, te mostramos el sistema en una videollamada."
+                "@type": "WebSite",
+                "@id": "https://sysdevup.com/#sitio",
+                "url": "https://sysdevup.com/",
+                "name": "SysDevUp",
+                "inLanguage": "es-EC",
+                "publisher": {
+                    "@id": "https://sysdevup.com/#organizacion"
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿Qué tipos de comprobantes puedo emitir?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Puedes emitir facturas, notas de crédito, notas de débito, retenciones y guías de remisión. Los cinco vienen en todos los planes y cuentan para el mismo cupo anual de documentos."
+                "@type": "WebPage",
+                "@id": "https://sysdevup.com/facturacion-electronica#pagina",
+                "url": "https://sysdevup.com/facturacion-electronica",
+                "name": "Facturación Electrónica en Ecuador desde $19/año | SysDevUp",
+                "description": "Facturación electrónica en Ecuador desde $19 al año, con control de inventario incluido. Emite facturas, notas de crédito, notas de débito, retenciones y guías de remisión desde tu celular o computadora, y automatiza tus cobros mensuales.",
+                "inLanguage": "es-EC",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/#sitio"
+                },
+                "primaryImageOfPage": {
+                    "@type": "ImageObject",
+                    "url": "https://sysdevup.com/media/img/compartir-facturacion-electronica.jpg"
+                },
+                "dateModified": "2026-11-30",
+                "mainEntity": {
+                    "@id": "https://sysdevup.com/facturacion-electronica#producto"
+                },
+                "breadcrumb": {
+                    "@id": "https://sysdevup.com/facturacion-electronica#migas"
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿SysDevUp cumple con lo que exige el SRI?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí, y lo mantenemos al día sin que tengas que hacer nada. Cada comprobante lleva en su información adicional el RUC de SysDevUp como proveedor del sistema, como pide la Resolución NAC-DGERCGC26-00000027, en los cinco tipos. Si eres RIMPE, eliges tu leyenda, emprendedor o negocio popular, en la configuración de facturación, y sale en el XML y en el PDF. Y el sistema aplica las reglas de consumidor final: el tope de $50 por factura y que, una vez autorizadas, esas facturas no se anulan."
+                "@type": "Product",
+                "@id": "https://sysdevup.com/facturacion-electronica#producto",
+                "additionalType": "https://schema.org/SoftwareApplication",
+                "name": "Sistema de Facturación Electrónica SysDevUp",
+                "description": "Sistema de facturación electrónica para emitir y administrar comprobantes electrónicos en Ecuador.",
+                "category": "Software de facturación electrónica",
+                "brand": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                },
+                "manufacturer": {
+                    "@id": "https://sysdevup.com/#organizacion"
+                },
+                "audience": {
+                    "@type": "BusinessAudience",
+                    "audienceType": "Negocios en Ecuador que emiten comprobantes electrónicos del SRI: comercios, profesionales y negocios RIMPE"
+                },
+                "image": "https://sysdevup.com/media/img/compartir-facturacion-electronica.jpg",
+                "url": "https://sysdevup.com/facturacion-electronica",
+                "offers": {
+                    "@type": "AggregateOffer",
+                    "lowPrice": "19",
+                    "highPrice": "399",
+                    "priceCurrency": "USD",
+                    "offerCount": "4",
+                    "offers": [
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Inicio",
+                            "description": "Hasta 100 documentos al año e inventario de hasta 25 productos.",
+                            "price": "19",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "19",
+                                "priceCurrency": "USD",
+                                "unitCode": "ANN",
+                                "unitText": "año"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Negocio",
+                            "description": "Hasta 500 documentos al año e inventario de hasta 250 productos.",
+                            "price": "59",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "59",
+                                "priceCurrency": "USD",
+                                "unitCode": "ANN",
+                                "unitText": "año"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Profesional",
+                            "description": "Hasta 1.500 documentos al año e inventario de hasta 1.500 productos.",
+                            "price": "149",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "149",
+                                "priceCurrency": "USD",
+                                "unitCode": "ANN",
+                                "unitText": "año"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "name": "Plan Empresa",
+                            "description": "Hasta 4.000 documentos al año e inventario de hasta 4.500 productos.",
+                            "price": "399",
+                            "priceCurrency": "USD",
+                            "priceSpecification": {
+                                "@type": "UnitPriceSpecification",
+                                "price": "399",
+                                "priceCurrency": "USD",
+                                "unitCode": "ANN",
+                                "unitText": "año"
+                            }
+                        }
+                    ]
                 }
             },
             {
-                "@type": "Question",
-                "name": "¿Qué pasa si el SRI no responde?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Tu comprobante queda guardado y el sistema lo vuelve a enviar solo, varias veces y cada vez con más espacio entre intentos, hasta que el SRI lo reciba. Además, un vigilante revisa cada minuto que nada se quede detenido y, si algo no avanza, te avisa por correo. En los cortes habituales del SRI no tienes que hacer nada más."
-                }
+                "@type": "BreadcrumbList",
+                "@id": "https://sysdevup.com/facturacion-electronica#migas",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Inicio",
+                        "item": "https://sysdevup.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Facturación electrónica",
+                        "item": "https://sysdevup.com/facturacion-electronica"
+                    }
+                ]
             },
             {
-                "@type": "Question",
-                "name": "¿Cómo sé si el SRI autorizó mi comprobante?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Cada comprobante muestra su estado: en proceso, autorizado, devuelto o no autorizado. En el monitor de comprobantes los ves todos juntos, con la respuesta del SRI y su motivo cuando lo devuelve, y desde ahí puedes reintentar el envío o reenviarle el correo a tu cliente."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Cómo hago una nota de crédito o anulo un comprobante?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "La nota de crédito se hace desde la factura original: el sistema trae el mismo cliente y sus productos con la tarifa de IVA con que se facturaron, y no te deja devolver más de lo que queda de esa factura. Para anular, el sistema registra la anulación y te indica qué falta hacer en el SRI según el tipo de comprobante, porque el SRI solo acepta anulaciones desde su portal en línea."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Cuánto cuesta la facturación electrónica?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Hay cuatro planes anuales, y todos traen el control de inventario incluido: Inicio a $19 por año hasta 100 documentos y 25 productos, Negocio a $59 hasta 500 documentos y 250 productos, Profesional a $149 hasta 1.500 documentos y 1.500 productos, y Empresa a $399 hasta 4.000 documentos y 4.500 productos. Todos los planes tienen una vigencia de 12 meses."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Los precios incluyen IVA?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Son precios finales: no se les suma IVA."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Qué pasa si llego al límite de documentos de mi plan?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Al llegar al tope, el sistema no te deja emitir más hasta que ampliemos tu cupo. Si ves que te vas a quedar corto, escríbenos y lo conversamos según cuántos documentos te falten para terminar tu año."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿El control de inventario está incluido?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí. Cada plan trae el control de inventarios con su cupo de productos activos: 25, 250, 1.500 o 4.500. Llevas existencias por bodega, kardex, compras con costo promedio e informes, y si lo activas, cada factura autorizada por el SRI descuenta el stock sola. Si necesitas más de 4.500 productos, lo conversamos."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Puedo usar mi propia firma electrónica?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí, es la que se usa: la firma no está incluida en los planes. Subes tú mismo el archivo .p12 con su contraseña en la pantalla de certificado de firma, y el sistema lee su fecha de caducidad: te avisa por correo 30 días antes de que venza y otra vez cuando faltan 7. Si prefieres, te ayudamos a configurarla."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Puedo facturar desde el celular?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí. El sistema funciona desde computadora, tablet o celular, sin necesidad de instalar programas."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Pueden emitirse solas mis facturas mensuales?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí. Si les cobras lo mismo a los mismos clientes cada mes, el sistema puede emitir esas facturas automáticamente el día que elijas. Se agrega sobre tu plan actual, no es un servicio aparte, y las facturas descuentan del mismo cupo de comprobantes."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿En qué formatos obtengo los comprobantes?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Cada comprobante se genera en PDF y XML, con su clave de acceso, y puede enviarse automáticamente al correo de tu cliente."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Puedo registrar las facturas de mis proveedores?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí. Subes sus XML o el reporte del SRI en línea, el sistema comprueba cada factura con el SRI y la conviertes en compra de inventario o en gasto. Viene incluido en todos los planes: registrar cuenta hasta el mismo número de documentos del plan."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Qué pasa con mis comprobantes si dejo el servicio?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Mientras tu plan esté vigente puedes descargar cada comprobante en XML y PDF. Si no renuevas, tu información se conserva 90 días más: en ese plazo puedes volver o pedirnos una copia. Igual te recomendamos guardar tus comprobantes por tu cuenta, porque conservarlos es una obligación tributaria del contribuyente."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Respaldan mi información?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sí. Cada noche se hace una copia de seguridad cifrada de tu información y de tus comprobantes autorizados, y se guarda fuera del servidor donde trabaja el sistema."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "¿Cómo me atienden si tengo una duda o un problema?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Por WhatsApp, y te responde una persona. Te acompañamos también después de empezar: con la firma, con la configuración y con las dudas del día a día. En los planes Negocio y superiores tu consulta tiene prioridad."
-                }
+                "@type": "FAQPage",
+                "@id": "https://sysdevup.com/facturacion-electronica#preguntas",
+                "isPartOf": {
+                    "@id": "https://sysdevup.com/facturacion-electronica#pagina"
+                },
+                "inLanguage": "es-EC",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué necesito para emitir comprobantes electrónicos en Ecuador?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Necesitas una firma electrónica vigente. La firma no está incluida en los planes de SysDevUp: si ya tienes una, puedes utilizarla; si necesitas obtenerla o renovarla, te orientamos durante el proceso."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo probarlo antes de contratar?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Te abrimos una prueba gratis de 15 días con tu empresa y tu firma electrónica, en el ambiente de pruebas del SRI: emites los cinco tipos de comprobante, el SRI los autoriza igual que en producción —aunque sin validez tributaria— y el PDF llega al correo. Incluye hasta 25 documentos y 25 productos. Si decides contratar, sigues con la misma cuenta, con tus clientes y productos ya cargados, y pasas a producción. Si todavía no tienes firma, te mostramos el sistema en una videollamada."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué tipos de comprobantes puedo emitir?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Puedes emitir facturas, notas de crédito, notas de débito, retenciones y guías de remisión. Los cinco vienen en todos los planes y cuentan para el mismo cupo anual de documentos."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿SysDevUp cumple con lo que exige el SRI?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí, y lo mantenemos al día sin que tengas que hacer nada. Cada comprobante lleva en su información adicional el RUC de SysDevUp como proveedor del sistema, como pide la Resolución NAC-DGERCGC26-00000027, en los cinco tipos. Si eres RIMPE, eliges tu leyenda —emprendedor o negocio popular— en la configuración de facturación, y sale en el XML y en el PDF. Y el sistema aplica las reglas de consumidor final: el tope de $50 por factura y que, una vez autorizadas, esas facturas no se anulan."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué pasa si el SRI no responde?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Tu comprobante queda guardado y el sistema lo vuelve a enviar solo, varias veces y cada vez con más espacio entre intentos, hasta que el SRI lo reciba. Además, un vigilante revisa cada minuto que nada se quede detenido y, si algo no avanza, te avisa por correo. En los cortes habituales del SRI no tienes que hacer nada más."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Cómo sé si el SRI autorizó mi comprobante?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Cada comprobante muestra su estado: en proceso, autorizado, devuelto o no autorizado. En el monitor de comprobantes los ves todos juntos, con la respuesta del SRI y su motivo cuando lo devuelve, y desde ahí puedes reintentar el envío o reenviarle el correo a tu cliente."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Cómo hago una nota de crédito o anulo un comprobante?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "La nota de crédito se hace desde la factura original: el sistema trae el mismo cliente y sus productos con la tarifa de IVA con que se facturaron, y no te deja devolver más de lo que queda de esa factura. Para anular, el sistema registra la anulación y te indica qué falta hacer en el SRI según el tipo de comprobante, porque el SRI solo acepta anulaciones desde su portal en línea."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Cuánto cuesta la facturación electrónica?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Hay cuatro planes anuales, y todos traen el control de inventario incluido: Inicio a $19 por año hasta 100 documentos y 25 productos, Negocio a $59 hasta 500 documentos y 250 productos, Profesional a $149 hasta 1.500 documentos y 1.500 productos, y Empresa a $399 hasta 4.000 documentos y 4.500 productos. Todos los planes tienen una vigencia de 12 meses."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Los precios incluyen IVA?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Son precios finales: no se les suma IVA."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué pasa si llego al límite de documentos de mi plan?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Al llegar al tope, el sistema no te deja emitir más hasta que ampliemos tu cupo. Si ves que te vas a quedar corto, escríbenos y lo conversamos según cuántos documentos te falten para terminar tu año."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿El control de inventario está incluido?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Cada plan trae el control de inventarios con su cupo de productos activos: 25, 250, 1.500 o 4.500. Llevas existencias por bodega, kardex, compras con costo promedio e informes, y si lo activas, cada factura autorizada por el SRI descuenta el stock sola. Si necesitas más de 4.500 productos, lo conversamos."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo usar mi propia firma electrónica?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí, es la que se usa: la firma no está incluida en los planes. Subes tú mismo el archivo .p12 con su contraseña en la pantalla de certificado de firma, y el sistema lee su fecha de caducidad: te avisa por correo 30 días antes de que venza y otra vez cuando faltan 7. Si prefieres, te ayudamos a configurarla."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo facturar desde el celular?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. El sistema funciona desde computadora, tablet o celular, sin necesidad de instalar programas."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Pueden emitirse solas mis facturas mensuales?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Si les cobras lo mismo a los mismos clientes cada mes, el sistema puede emitir esas facturas automáticamente el día que elijas. Se agrega sobre tu plan actual —no es un servicio aparte— y las facturas descuentan de tu mismo cupo. Escríbenos y lo coordinamos según cuántos clientes fijos tengas."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿En qué formatos obtengo los comprobantes?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Cada comprobante se genera en PDF y XML, con su clave de acceso, y puede enviarse automáticamente al correo de tu cliente."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo registrar las facturas de mis proveedores?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Subes sus XML o el reporte del SRI en línea, el sistema comprueba cada factura con el SRI y la conviertes en compra de inventario o en gasto. Viene incluido en todos los planes: registrar cuenta hasta el mismo número de documentos del plan."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué pasa con mis comprobantes si dejo el servicio?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Mientras tu plan esté vigente puedes descargar cada comprobante en XML y PDF. Si no renuevas, tu información se conserva 90 días más: en ese plazo puedes volver o pedirnos una copia. Igual te recomendamos guardar tus comprobantes por tu cuenta, porque conservarlos es una obligación tributaria del contribuyente."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Respaldan mi información?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Cada noche se hace una copia de seguridad cifrada de tu información y de tus comprobantes autorizados, y se guarda fuera del servidor donde trabaja el sistema."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Cómo me atienden si tengo una duda o un problema?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Por WhatsApp, y te responde una persona. Te acompañamos también después de empezar: con la firma, con la configuración y con las dudas del día a día. En los planes Negocio y superiores tu consulta tiene prioridad."
+                        }
+                    }
+                ]
             }
         ]
     }
@@ -522,6 +671,7 @@
                     <address>
                         <span>Quito, Ecuador</span>
                         <a href="tel:+593999823447">+593 99 982 3447</a>
+                        <a href="mailto:soporte@sysdevup.com">soporte@sysdevup.com</a>
                     </address>
                 </div>
                 <div>
@@ -540,6 +690,8 @@
                         <li><a href="./#como-empezar">Cómo empezar</a></li>
                         <li><a href="https://sistema.sysdevup.com/" target="_blank" rel="noopener noreferrer">Acceder al sistema</a></li>
                         <li><a href="https://wa.me/+593999823447?text=Hola, necesito más información sobre tus servicios. Vengo de la página web." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                        <li><a href="https://www.facebook.com/profile.php?id=61591653293172" target="_blank" rel="noopener noreferrer me">Facebook</a></li>
+                        <li><a href="https://www.tiktok.com/@sysdevup" target="_blank" rel="noopener noreferrer me">TikTok</a></li>
                     </ul>
                 </div>
                 <div>
