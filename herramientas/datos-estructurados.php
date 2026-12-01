@@ -290,8 +290,8 @@ function generar(string $archivo, array $cfg, string $html, string $fecha, array
             'inLanguage' => 'es-EC',
             'author' => ['@id' => ID_ORG],
             'publisher' => ['@id' => ID_ORG],
-            'datePublished' => $cfg['articulo'],
-            'dateModified' => $fecha,
+            'datePublished' => $cfg['articulo'] . 'T00:00:00-05:00',
+            'dateModified' => $fecha . 'T00:00:00-05:00',
             'mainEntityOfPage' => ['@id' => $url . '#pagina'],
         ];
         if (!empty($img[1])) {
