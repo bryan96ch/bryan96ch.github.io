@@ -193,6 +193,18 @@ a:hover{text-decoration-thickness:2px}
 .cierre{background:var(--marino);color:#fff;border-radius:clamp(36px,6vw,72px) clamp(36px,6vw,72px) 0 0;padding-block:clamp(3.5rem,8vw,6rem);text-align:center}
 .cierre h2{font-size:clamp(2.1rem,4.4vw,3.4rem);letter-spacing:-.02em}
 .cierre p{margin:1.1rem auto 2.1rem;font-size:1.15rem;color:var(--sobre-oscuro)}
+.cierre .cierre-alterna{margin:1.6rem 0 0;font-size:1.05rem}
+.cierre .enlace-flecha{color:#fff}
+.nota-humana a{color:#fff;font-weight:600}
+
+.seccion-resumen{padding-block:clamp(2.5rem,5vw,4rem) 0}
+.resumen{background:var(--tinte);border-radius:var(--radio);padding:clamp(1.75rem,4vw,3rem)}
+.resumen h2{font-size:clamp(1.6rem,2.8vw,2.15rem);letter-spacing:-.015em;margin-bottom:1.4rem}
+.resumen dl{margin:0}
+.resumen dl>div{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);column-gap:2rem;padding-block:.95rem;border-top:1px solid var(--borde);border-top-color:color-mix(in oklab,var(--c) 24%,transparent)}
+.resumen dt{display:flex;align-items:baseline;gap:.75rem;font-weight:600}
+.resumen dt::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--c);transform:translateY(1px)}
+.resumen dd{margin:0}
 
 .pie{background:var(--marino-3);color:var(--sobre-oscuro);padding-block:clamp(2.5rem,5vw,3.5rem) 2rem;font-size:.98rem}
 .pie-grilla{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:2rem}
@@ -349,6 +361,8 @@ a:hover{text-decoration-thickness:2px}
   .ruta p{margin-inline:0}
   .automatizar{grid-template-columns:1fr}
   .garantias{grid-template-columns:1fr}
+  .resumen dl>div{grid-template-columns:1fr;row-gap:.3rem}
+  .resumen dd{padding-left:calc(12px + .75rem)}
 }
 @media (max-width:480px){
   .marca img{height:46px}

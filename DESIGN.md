@@ -295,7 +295,7 @@ La primera pantalla es una grilla 7/5: texto a la izquierda, mapa o dibujo a la 
 
 **El inicio.** Los módulos se ordenan como el mapa: la tarjeta de facturación a la izquierda, más grande y pegajosa (sticky a 6.5rem), y las otras cuatro apiladas a la derecha como ramales. Un tronco azul vertical recorre el hueco entre columnas (`hueco`) y cada ramal llega a su tarjeta con un tramo horizontal del color de su línea, a la altura del eje del título. Los pasos de «Cómo empezar» son tres estaciones numeradas sobre una línea azul horizontal; en celular la línea pasa a vertical a la izquierda.
 
-**Una página de producto** sigue siempre este orden: portada con resplandor y garantías; antes y después (blanco); «Todo lo que incluye» (`claro`); planes (blanco), con sus avisos; preguntas frecuentes (`claro`); cierre marino. Cada sección es la misma pieza en las cinco páginas, coloreada por `--c`, `--ct` y `--tinte`.
+**Una página de producto** sigue siempre este orden: portada con resplandor y garantías; «En pocas palabras» (blanco, con la caja del tinte); antes y después (blanco); «Todo lo que incluye» (`claro`); planes (blanco), con sus avisos; preguntas frecuentes (`claro`); cierre marino. Cada sección es la misma pieza en las cinco páginas, coloreada por `--c`, `--ct` y `--tinte`.
 - El **antes y después** es una tabla de tres columnas (`1fr 88px 1fr`): «hoy» a la izquierda en `tinta-suave`, un tramo de línea al centro y «con SysDevUp» a la derecha en `tinta` a 500, con su condición en letra chica debajo. En celular pasa a dos columnas: una línea vertical de 7px a la izquierda que termina en estación, y cada lado con su etiqueta visible.
 - **Todo lo que incluye** es una lista a dos columnas (3.5rem de separación) con estación de 12px y filete inferior; una columna en celular.
 - Los **planes** van en una grilla automática de mínimo 235px por tarjeta, con 2.25rem entre filas para que quepa la pestaña. Un producto de un solo plan usa la tarjeta ancha: cabecera a la izquierda (1fr) y funciones a dos columnas a la derecha (1.4fr); una columna en celular.
@@ -391,6 +391,12 @@ Tarjetas blancas de contorno, para comparar sin adornos.
 ### Portada de producto
 Banda marino con resplandor del módulo (ver la regla del resplandor) y costura redondeada abajo. Izquierda: migas, h1 con el nombre del producto y debajo el precio a tamaño display con «desde» y «al año» pequeños, bajada, botón claro de WhatsApp con «Ver los planes» al lado, y la nota humana en `sobre-oscuro`. Derecha: el dibujo del producto. Debajo, las cuatro razones con ícono de trazo blanco.
 
+### En pocas palabras (componente de producto)
+La ficha del producto, hecha para que una persona o un buscador con IA la lea sin interpretar: qué es, para quién, qué resuelve, qué incluye, precio y cómo se contrata, cada respuesta en una o dos frases sacadas de lo que la página ya afirma. Va justo después de la portada.
+- **Caja:** fondo `--tinte`, radio 28px, relleno clamp(1.75rem, 4vw, 3rem), sin borde ni sombra. Va en una sección blanca con poco aire arriba (clamp(2.5rem, 5vw, 4rem)) y ninguno abajo, para que el antes y después no quede pegado; **no va en una sección `claro`**: la portada marino tiene las esquinas de abajo redondeadas y debajo asomaría el blanco del `body` en dos cuñas.
+- **Título:** h2 de clamp(1.6rem, 2.8vw, 2.15rem), «{Producto} de SysDevUp, en pocas palabras».
+- **Filas:** un `dl` con cada par en un `div`; dos columnas (13rem para el `dt` a 600, el resto para el `dd` en `tinta`), separadas por un filete del color del módulo al 24 %. El `dt` lleva la estación de 12/3px. En celular (≤720px) pasa a una columna y el `dd` se sangra hasta el texto del `dt`.
+
 ### Antes y después (componente de producto)
 Lista ordenada de filas entre filetes `borde`. Cada fila: lo que el cliente hace hoy, un tramo que nace gris y llega del color del módulo a una estación, y el mismo trabajo con SysDevUp, con su condición en letra chica teñida (`color-mix` al 38 %). La cabecera de columnas «Hoy / Con SysDevUp» es un rótulo en mayúsculas (la segunda en `--ct`) y es decorativa para lectores; en celular la cabecera desaparece y cada lado lleva su propia etiqueta visible, mientras el tramo se vuelve vertical.
 
@@ -400,7 +406,9 @@ Lista ordenada de filas entre filetes `borde`. Cada fila: lo que el cliente hace
 Banda marino compacta con migas y h1, sin resplandor. El texto va en una columna de secciones con h2 a tamaño título y filete `borde` entre ellas; las viñetas de lista son estaciones de 11px en `--ct`, no puntos sólidos.
 
 ### Cierre
-Banda marino centrada con costura redondeada arriba: h2 grande, una frase en `sobre-oscuro` y el botón claro de WhatsApp. Cierra todas las páginas de producto y el inicio.
+Banda marino centrada con costura redondeada arriba: h2 grande, una frase en `sobre-oscuro` y el botón claro de WhatsApp. Cierra todas las páginas de producto y el inicio. En las de producto, debajo del botón va «Pide una demostración por videollamada» como enlace con flecha blanco (1.6rem de aire arriba), con su propio mensaje de WhatsApp: es la acción secundaria, nunca un segundo botón.
+
+**Nota humana con enlace.** En facturación, la nota de la portada termina en «Pide tu prueba gratis de 15 días», un enlace blanco a 600 con su mensaje de WhatsApp. Solo facturación tiene prueba gratis: no se copia a las otras páginas.
 
 ### Dibujos de producto
 Las cinco ilustraciones (`media/img/hero-*.svg`) son propias y siguen la gramática del mapa:

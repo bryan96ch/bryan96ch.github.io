@@ -26,7 +26,7 @@
     <meta name="theme-color" content="#071a33">
     <link rel="preload" href="fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/sitio.css?1.0.1">
+    <link rel="stylesheet" href="css/sitio.css?1.0.2">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -197,7 +197,7 @@
                         {
                             "@type": "Offer",
                             "name": "Plan Inicio",
-                            "description": "Hasta 100 documentos al año e inventario de hasta 25 productos.",
+                            "description": "Hasta 100 documentos al año, 25 productos en inventario, 1 establecimiento, 1 punto de emisión y 1 usuario.",
                             "price": "19",
                             "priceCurrency": "USD",
                             "priceSpecification": {
@@ -211,7 +211,7 @@
                         {
                             "@type": "Offer",
                             "name": "Plan Negocio",
-                            "description": "Hasta 500 documentos al año e inventario de hasta 250 productos.",
+                            "description": "Hasta 500 documentos al año, 250 productos en inventario, 2 establecimientos, 4 puntos de emisión y 4 usuarios.",
                             "price": "59",
                             "priceCurrency": "USD",
                             "priceSpecification": {
@@ -225,7 +225,7 @@
                         {
                             "@type": "Offer",
                             "name": "Plan Profesional",
-                            "description": "Hasta 1.500 documentos al año e inventario de hasta 1.500 productos.",
+                            "description": "Hasta 1.500 documentos al año, 1.500 productos en inventario, 3 establecimientos, 6 puntos de emisión y 6 usuarios.",
                             "price": "149",
                             "priceCurrency": "USD",
                             "priceSpecification": {
@@ -239,7 +239,7 @@
                         {
                             "@type": "Offer",
                             "name": "Plan Empresa",
-                            "description": "Hasta 4.000 documentos al año e inventario de hasta 4.500 productos.",
+                            "description": "Hasta 4.000 documentos al año, 4.500 productos en inventario, 5 establecimientos, 10 puntos de emisión y 10 usuarios.",
                             "price": "399",
                             "priceCurrency": "USD",
                             "priceSpecification": {
@@ -281,6 +281,22 @@
                 "mainEntity": [
                     {
                         "@type": "Question",
+                        "name": "¿Qué es SysDevUp?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "SysDevUp es un sistema web de gestión para negocios en Ecuador, hecho por un equipo de Quito con más de 10 años haciendo software para empresas. Su centro es la facturación electrónica del SRI, con el control de inventario incluido, y cuando lo necesites le sumas contabilidad, un consultorio médico o un servicio técnico en el mismo sistema. Se contrata por WhatsApp y te atiende una persona."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Para qué tipo de negocios sirve?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Para cualquier negocio que tenga que emitir comprobantes electrónicos del SRI: comercios, profesionales independientes, negocios RIMPE, distribuidoras o empresas de servicios. El plan se elige por cuántos documentos emites al año, de 100 a 4.000. Si tienes un consultorio médico o un servicio técnico, sus planes ya traen la facturación incluida."
+                        }
+                    },
+                    {
+                        "@type": "Question",
                         "name": "¿Qué necesito para emitir comprobantes electrónicos en Ecuador?",
                         "acceptedAnswer": {
                             "@type": "Answer",
@@ -313,6 +329,14 @@
                     },
                     {
                         "@type": "Question",
+                        "name": "¿Sirve si soy RIMPE?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Eliges tu leyenda de RIMPE —emprendedor o negocio popular— en la configuración de facturación, y el sistema la pone en el XML y en el PDF de cada comprobante. Los planes empiezan en $19 al año, para 100 documentos, y si no estás obligado a llevar contabilidad, tu plan ya trae el libro de ingresos y gastos, sin costo adicional."
+                        }
+                    },
+                    {
+                        "@type": "Question",
                         "name": "¿Qué pasa si el SRI no responde?",
                         "acceptedAnswer": {
                             "@type": "Answer",
@@ -329,6 +353,14 @@
                     },
                     {
                         "@type": "Question",
+                        "name": "¿Qué hago si el SRI devuelve o no autoriza un comprobante?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "El sistema te muestra el motivo que dio el SRI. Corriges el dato que falló y emites un comprobante nuevo; el rechazado queda en tu historial y cuenta en tu cupo. Es distinto de cuando el SRI no responde: ahí el comprobante no fue rechazado, y el sistema lo vuelve a enviar solo."
+                        }
+                    },
+                    {
+                        "@type": "Question",
                         "name": "¿Cómo hago una nota de crédito o anulo un comprobante?",
                         "acceptedAnswer": {
                             "@type": "Answer",
@@ -340,7 +372,7 @@
                         "name": "¿Cuánto cuesta la facturación electrónica?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Hay cuatro planes anuales, y todos traen el control de inventario incluido: Inicio a $19 por año hasta 100 documentos y 25 productos, Negocio a $59 hasta 500 documentos y 250 productos, Profesional a $149 hasta 1.500 documentos y 1.500 productos, y Empresa a $399 hasta 4.000 documentos y 4.500 productos. Todos los planes tienen una vigencia de 12 meses."
+                            "text": "Hay cuatro planes anuales, y todos traen el control de inventario incluido: Inicio a $19 por año hasta 100 documentos y 25 productos, Negocio a $59 hasta 500 documentos y 250 productos, Profesional a $149 hasta 1.500 documentos y 1.500 productos, y Empresa a $399 hasta 4.000 documentos y 4.500 productos. De un plan a otro cambian también los establecimientos, los puntos de emisión y los usuarios: de 1 en Inicio a 5 establecimientos, 10 puntos de emisión y 10 usuarios en Empresa. Todos los planes tienen una vigencia de 12 meses."
                         }
                     },
                     {
@@ -353,10 +385,26 @@
                     },
                     {
                         "@type": "Question",
+                        "name": "¿Qué plan necesito según cuántos documentos emito?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Cuenta los comprobantes que emites en un año: facturas, notas de crédito y débito, retenciones y guías de remisión suman al mismo cupo. En promedio, Inicio alcanza para unos 8 al mes; Negocio, para unos 41; Profesional, para 125, y Empresa, para unos 333. El cupo es del año, así que un mes de más ventas no es problema mientras no pases del total. Si no sabes cuántos emites, escríbenos y lo calculamos contigo."
+                        }
+                    },
+                    {
+                        "@type": "Question",
                         "name": "¿Qué pasa si llego al límite de documentos de mi plan?",
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "Al llegar al tope, el sistema no te deja emitir más hasta que ampliemos tu cupo. Si ves que te vas a quedar corto, escríbenos y lo conversamos según cuántos documentos te falten para terminar tu año."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo cambiar de plan?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Escríbenos y lo cambiamos; los cupos del plan nuevo rigen desde ese momento. Si pasas a un plan más chico no se borra nada de lo que ya tienes: solo no puedes crear más de lo que permite el plan. Cómo queda el pago por los meses que te faltan lo conversamos en cada caso."
                         }
                     },
                     {
@@ -381,6 +429,14 @@
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "Sí. El sistema funciona desde computadora, tablet o celular, sin necesidad de instalar programas."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Puedo usarlo en varias computadoras o con varios usuarios?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sí. Entras con tu usuario desde cualquier computadora, tablet o celular, y puedes tener la sesión abierta en varios a la vez. Si otras personas de tu negocio también lo usan, cada una tiene su propio usuario: 1 en el plan Inicio, 4 en Negocio, 6 en Profesional y 10 en Empresa."
                         }
                     },
                     {
@@ -421,6 +477,22 @@
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "Sí. Cada noche se hace una copia de seguridad cifrada de tu información y de tus comprobantes autorizados, y se guarda fuera del servidor donde trabaja el sistema."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Cómo lo contrato?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Escríbenos por WhatsApp y cuéntanos qué vendes y cómo facturas hoy. Te ayudamos a elegir el plan, creamos la cuenta de tu empresa y la configuramos contigo: subes tu firma electrónica, cargas tus productos y emites tu primera factura con nuestra ayuda. No hay formularios que llenar ni nada que instalar."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Qué diferencia a SysDevUp de otros sistemas de facturación?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Lo que puedes comprobar en esta página: el control de inventario viene incluido en todos los planes; los precios son anuales y finales, desde $19; las facturas de tus proveedores se comprueban con el SRI antes de registrarlas, y cuando lo necesites le sumas contabilidad, un consultorio o un servicio técnico en el mismo sistema, ya conectados. Y detrás hay personas que te atienden por WhatsApp, también después de empezar."
                         }
                     },
                     {
@@ -486,13 +558,13 @@
                 <div class="portada-grilla">
                     <div>
                         <nav class="migas" aria-label="Migas de pan"><a href="./">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Facturación electrónica</span></nav>
-                        <h1>Facturación electrónica <span class="precio"><small>desde</small> $19 <small>al año</small></span></h1>
-                        <p class="bajada">Emite facturas, notas de crédito y débito, retenciones y guías de remisión desde el celular o la computadora, con el <strong>control de inventario incluido</strong> en todos los planes.</p>
+                        <h1>Sistema de facturación electrónica <span class="precio"><small>desde</small> $19 <small>al año</small></span></h1>
+                        <p class="bajada">Para negocios en Ecuador: emite facturas, notas de crédito y débito, retenciones y guías de remisión del SRI desde el celular o la computadora, con el <strong>control de inventario incluido</strong> en todos los planes.</p>
                         <div class="acciones">
                             <a class="boton boton-claro" href="https://wa.me/+593999823447?text=Hola, quiero información sobre facturación electrónica. Vengo de la página web." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.1 4 4.1-1.07A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.2 15.03l-.28-.17-2.44.64.65-2.38-.18-.29A8.1 8.1 0 0 1 12.04 3.8zm-3.2 3.6c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.7 2.7 4.19 3.68 2.07.82 2.5.66 2.95.62.45-.04 1.44-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.69-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.47-.4-.41-.55-.41z"/></svg> Escríbenos por WhatsApp</a>
                             <a class="enlace-flecha" href="#planes">Ver los planes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
                         </div>
-                        <p class="nota-humana">Te responde una persona, y te acompaña también después de empezar.</p>
+                        <p class="nota-humana">Te responde una persona, y te acompaña también después de empezar. <a href="https://wa.me/+593999823447?text=Hola, quiero la prueba gratis de facturación electrónica. Vengo de la página web." target="_blank" rel="noopener noreferrer">Pide tu prueba gratis de 15 días</a>.</p>
                     </div>
                     <img class="dibujo-producto" src="media/img/hero-facturacion.svg" alt="Dibujo de una factura electrónica autorizada y enviada por correo" width="360" height="350">
                 </div>
@@ -502,6 +574,24 @@
                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12.2l2.3 2.3 4.2-4.6"/></svg><div><strong>Compras verificadas</strong><span>Las facturas de tus proveedores, comprobadas con el SRI.</span></div></li>
                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/></svg><div><strong>Inventario incluido</strong><span>De 25 a 4.500 productos, según el plan.</span></div></li>
                 </ul>
+            </div>
+        </section>
+
+        <section class="seccion seccion-resumen" aria-labelledby="titulo-resumen">
+            <div class="envoltura">
+                <div class="resumen">
+                    <h2 id="titulo-resumen">La facturación electrónica de SysDevUp, en pocas palabras</h2>
+                    <dl>
+                        <div><dt>Qué es</dt><dd>Un sistema web para emitir los comprobantes electrónicos del SRI y llevar tus ventas, tus compras y tu inventario en un mismo lugar. Lo hace SysDevUp, un equipo de Quito.</dd></div>
+                        <div><dt>Para quién</dt><dd>Negocios en Ecuador que tienen que facturar electrónicamente: comercios, profesionales, negocios RIMPE y empresas, también si no tienen a nadie que sepa de sistemas.</dd></div>
+                        <div><dt>Qué resuelve</dt><dd>Haces la factura sin volver a escribir los datos del cliente, el SRI la autoriza y le llega por correo. Las facturas de tus proveedores entran desde sus XML o el reporte del SRI, y tu inventario se mueve con cada compra y, si lo activas, con cada venta.</dd></div>
+                        <div><dt>Qué incluye</dt><dd>Facturas, notas de crédito, notas de débito, retenciones y guías de remisión; el PDF y el XML con su clave de acceso; el registro de tus compras; el control de inventario; el IVA del mes, e informes con exportación a Excel (CSV).</dd></div>
+                        <div><dt>Precio</dt><dd>Cuatro planes anuales, de $19 a $399, según cuántos documentos emites al año: de 100 a 4.000. Son precios finales: no se les suma IVA.</dd></div>
+                        <div><dt>Prueba gratis</dt><dd>15 días con tu empresa y tu firma electrónica, en el ambiente de pruebas del SRI, con hasta 25 documentos.</dd></div>
+                        <div><dt>Qué necesitas</dt><dd>Una firma electrónica vigente, que no está incluida, y un navegador: en computadora, tablet o celular, sin instalar nada.</dd></div>
+                        <div><dt>Cómo se contrata</dt><dd>Por WhatsApp: te ayudamos a elegir el plan, creamos la cuenta de tu empresa y la dejamos lista contigo.</dd></div>
+                    </dl>
+                </div>
             </div>
         </section>
 
@@ -535,7 +625,7 @@
                     <li>Historial organizado de comprobantes</li>
                     <li>Generación de PDF, XML y clave de acceso</li>
                     <li>Control de inventario incluido: existencias, kárdex y compras</li>
-                    <li>Reportes y herramientas de gestión en planes superiores</li>
+                    <li>Informes de ventas, clientes, compras y retenciones, con exportación a Excel (CSV)</li>
                     <li>Facturación automática de cobros mensuales (se agrega a pedido)</li>
                     <li>Las facturas de tus proveedores, verificadas con el SRI y registradas como compra o gasto</li>
                     <li>El IVA del mes: lo cobrado en ventas junto a lo pagado en compras</li>
@@ -548,7 +638,7 @@
             <div class="envoltura">
                 <div class="planes-intro">
                     <h2 id="titulo-planes" class="titulo-seccion">Planes de facturación electrónica</h2>
-                    <p class="texto-seccion">Elige según cuántos documentos emites al año. Todos incluyen el control de inventario y duran 12 meses.</p>
+                    <p class="texto-seccion">Elige según cuántos documentos emites al año: en promedio, Inicio alcanza para unos 8 al mes; Negocio, para unos 41; Profesional, para 125, y Empresa, para unos 333. Los cuatro tienen las mismas funciones, traen el control de inventario y duran 12 meses; cambian los cupos, el correo desde la dirección de tu empresa y el acompañamiento.</p>
                     <p class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.4"/></svg><span><strong>Necesitas una firma electrónica vigente.</strong> No está incluida en los planes: si ya tienes una, la usas; si necesitas sacarla o renovarla, te orientamos durante el proceso.</span></p>
                 </div>
                 <div class="planes-grilla">
@@ -556,49 +646,40 @@
                         <h3>Inicio</h3>
                         <p class="lema">Facturación electrónica sin complicaciones</p>
                         <p class="plan-precio"><strong>$19</strong><span>al año</span></p>
-                        <ul class="plan-cupos"><li>Documentos al año <strong>100</strong></li><li>Productos en inventario <strong>25</strong></li></ul>
+                        <ul class="plan-cupos"><li>Documentos al año <strong>100</strong></li><li>Productos en inventario <strong>25</strong></li><li>Establecimientos <strong>1</strong></li><li>Puntos de emisión <strong>1</strong></li><li>Usuarios <strong>1</strong></li></ul>
                         <ul class="plan-funciones">
                             <li>Facturas, notas de crédito y débito</li>
                             <li>Retenciones y guías de remisión</li>
                             <li>Registro de tus compras desde el SRI</li>
                             <li>Envío automático al cliente</li>
-                            <li>Consulta de documentos</li>
-                            <li>Soporte por chat</li>
+                            <li>Informes y exportación a Excel (CSV)</li>
                             <li>Acceso desde computadora y celular</li>
                             <li>Copias de seguridad cada noche</li>
+                            <li>Soporte por WhatsApp</li>
                         </ul>
                         <a class="boton boton-oscuro" href="https://wa.me/+593999823447?text=Estoy interesado en el plan INICIO de facturación electrónica." target="_blank" rel="noopener noreferrer">Lo quiero</a>
                     </article>
                     <article class="plan plan-recomendado">
                         <span class="plan-etiqueta">Recomendado</span>
                         <h3>Negocio</h3>
-                        <p class="lema">Más herramientas para administrar tu negocio</p>
+                        <p class="lema">Para un negocio que crece y factura con su equipo</p>
                         <p class="plan-precio"><strong>$59</strong><span>al año</span></p>
-                        <ul class="plan-cupos"><li>Documentos al año <strong>500</strong></li><li>Productos en inventario <strong>250</strong></li></ul>
+                        <ul class="plan-cupos"><li>Documentos al año <strong>500</strong></li><li>Productos en inventario <strong>250</strong></li><li>Establecimientos <strong>2</strong></li><li>Puntos de emisión <strong>4</strong></li><li>Usuarios <strong>4</strong></li></ul>
                         <ul class="plan-funciones">
                             <li>Todo lo del plan Inicio</li>
-                            <li>Clientes ilimitados</li>
-                            <li>Catálogo de productos</li>
-                            <li>Plantillas personalizables</li>
-                            <li>Reportes y exportación a Excel (CSV)</li>
-                            <li>Historial y búsqueda avanzada</li>
-                            <li>Multiusuario + soporte prioritario</li>
+                            <li>El correo a tu cliente puede salir desde la dirección de tu empresa</li>
+                            <li>Soporte prioritario</li>
                         </ul>
                         <a class="boton boton-oscuro" href="https://wa.me/+593999823447?text=Estoy interesado en el plan NEGOCIO de facturación electrónica." target="_blank" rel="noopener noreferrer">Lo quiero</a>
                     </article>
                     <article class="plan">
                         <h3>Profesional</h3>
-                        <p class="lema">Más control y automatización</p>
+                        <p class="lema">Más volumen, y te ayudamos a dejarlo listo</p>
                         <p class="plan-precio"><strong>$149</strong><span>al año</span></p>
-                        <ul class="plan-cupos"><li>Documentos al año <strong>1.500</strong></li><li>Productos en inventario <strong>1.500</strong></li></ul>
+                        <ul class="plan-cupos"><li>Documentos al año <strong>1.500</strong></li><li>Productos en inventario <strong>1.500</strong></li><li>Establecimientos <strong>3</strong></li><li>Puntos de emisión <strong>6</strong></li><li>Usuarios <strong>6</strong></li></ul>
                         <ul class="plan-funciones">
                             <li>Todo lo del plan Negocio</li>
-                            <li>Usuarios y permisos</li>
-                            <li>Reportes avanzados</li>
                             <li>Te ayudamos a cargar tus productos y clientes</li>
-                            <li>Automatizaciones</li>
-                            <li>Gestión avanzada de clientes y productos</li>
-                            <li>Exportación de información</li>
                             <li>Configuración y acompañamiento inicial</li>
                         </ul>
                         <a class="boton boton-oscuro" href="https://wa.me/+593999823447?text=Estoy interesado en el plan PROFESIONAL de facturación electrónica." target="_blank" rel="noopener noreferrer">Lo quiero</a>
@@ -607,15 +688,10 @@
                         <h3>Empresa</h3>
                         <p class="lema">Para negocios con mayor volumen de facturación</p>
                         <p class="plan-precio"><strong>$399</strong><span>al año</span></p>
-                        <ul class="plan-cupos"><li>Documentos al año <strong>4.000</strong></li><li>Productos en inventario <strong>4.500</strong></li></ul>
+                        <ul class="plan-cupos"><li>Documentos al año <strong>4.000</strong></li><li>Productos en inventario <strong>4.500</strong></li><li>Establecimientos <strong>5</strong></li><li>Puntos de emisión <strong>10</strong></li><li>Usuarios <strong>10</strong></li></ul>
                         <ul class="plan-funciones">
                             <li>Todo lo del plan Profesional</li>
-                            <li>Usuarios y permisos avanzados</li>
-                            <li>Reportes empresariales</li>
-                            <li>Automatizaciones avanzadas</li>
-                            <li>Soporte preferencial y acompañamiento personalizado</li>
-                            <li>Configuración inicial</li>
-                            <li>Importación de datos</li>
+                            <li>Acompañamiento personalizado</li>
                             <li>Atención prioritaria</li>
                         </ul>
                         <a class="boton boton-oscuro" href="https://wa.me/+593999823447?text=Estoy interesado en el plan EMPRESA de facturación electrónica." target="_blank" rel="noopener noreferrer">Lo quiero</a>
@@ -631,24 +707,33 @@
                     <h2 id="titulo-preguntas">Preguntas frecuentes sobre facturación electrónica</h2>
                 </div>
                 <div class="preguntas">
+                    <details><summary>¿Qué es SysDevUp? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>SysDevUp es un sistema web de gestión para negocios en Ecuador, hecho por un equipo de Quito con más de 10 años haciendo software para empresas. Su centro es la facturación electrónica del SRI, con el control de inventario incluido, y cuando lo necesites le sumas contabilidad, un consultorio médico o un servicio técnico en el mismo sistema. Se contrata por WhatsApp y te atiende una persona.</p></details>
+                    <details><summary>¿Para qué tipo de negocios sirve? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Para cualquier negocio que tenga que emitir comprobantes electrónicos del SRI: comercios, profesionales independientes, negocios RIMPE, distribuidoras o empresas de servicios. El plan se elige por cuántos documentos emites al año, de 100 a 4.000. Si tienes un <a href="software-para-consultorios-medicos">consultorio médico</a> o un <a href="software-para-servicio-tecnico">servicio técnico</a>, sus planes ya traen la facturación incluida.</p></details>
                     <details><summary>¿Qué necesito para emitir comprobantes electrónicos en Ecuador? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Necesitas una firma electrónica vigente. La firma no está incluida en los planes de SysDevUp: si ya tienes una, puedes utilizarla; si necesitas obtenerla o renovarla, te orientamos durante el proceso.</p></details>
                     <details><summary>¿Puedo probarlo antes de contratar? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. Te abrimos una prueba gratis de 15 días con tu empresa y tu firma electrónica, en el ambiente de pruebas del SRI: emites los cinco tipos de comprobante, el SRI los autoriza igual que en producción —aunque sin validez tributaria— y el PDF llega al correo. Incluye hasta 25 documentos y 25 productos. Si decides contratar, sigues con la misma cuenta, con tus clientes y productos ya cargados, y pasas a producción. Si todavía no tienes firma, te mostramos el sistema en una videollamada.</p></details>
                     <details><summary>¿Qué tipos de comprobantes puedo emitir? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Puedes emitir facturas, notas de crédito, notas de débito, retenciones y guías de remisión. Los cinco vienen en todos los planes y cuentan para el mismo cupo anual de documentos.</p></details>
                     <details><summary>¿SysDevUp cumple con lo que exige el SRI? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí, y lo mantenemos al día sin que tengas que hacer nada. Cada comprobante lleva en su información adicional el RUC de SysDevUp como proveedor del sistema, como pide la Resolución NAC-DGERCGC26-00000027, en los cinco tipos. Si eres RIMPE, eliges tu leyenda —emprendedor o negocio popular— en la configuración de facturación, y sale en el XML y en el PDF. Y el sistema aplica las reglas de consumidor final: el tope de $50 por factura y que, una vez autorizadas, esas facturas no se anulan.</p></details>
+                    <details><summary>¿Sirve si soy RIMPE? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. Eliges tu leyenda de RIMPE —emprendedor o negocio popular— en la configuración de facturación, y el sistema la pone en el XML y en el PDF de cada comprobante. Los planes empiezan en $19 al año, para 100 documentos, y si no estás obligado a llevar contabilidad, tu plan ya trae el libro de ingresos y gastos, sin costo adicional.</p></details>
                     <details><summary>¿Qué pasa si el SRI no responde? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Tu comprobante queda guardado y el sistema lo vuelve a enviar solo, varias veces y cada vez con más espacio entre intentos, hasta que el SRI lo reciba. Además, un vigilante revisa cada minuto que nada se quede detenido y, si algo no avanza, te avisa por correo. En los cortes habituales del SRI no tienes que hacer nada más.</p></details>
                     <details><summary>¿Cómo sé si el SRI autorizó mi comprobante? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Cada comprobante muestra su estado: en proceso, autorizado, devuelto o no autorizado. En el monitor de comprobantes los ves todos juntos, con la respuesta del SRI y su motivo cuando lo devuelve, y desde ahí puedes reintentar el envío o reenviarle el correo a tu cliente.</p></details>
+                    <details><summary>¿Qué hago si el SRI devuelve o no autoriza un comprobante? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>El sistema te muestra el motivo que dio el SRI. Corriges el dato que falló y emites un comprobante nuevo; el rechazado queda en tu historial y cuenta en tu cupo. Es distinto de cuando el SRI no responde: ahí el comprobante no fue rechazado, y el sistema lo vuelve a enviar solo.</p></details>
                     <details><summary>¿Cómo hago una nota de crédito o anulo un comprobante? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>La nota de crédito se hace desde la factura original: el sistema trae el mismo cliente y sus productos con la tarifa de IVA con que se facturaron, y no te deja devolver más de lo que queda de esa factura. Para anular, el sistema registra la anulación y te indica qué falta hacer en el SRI según el tipo de comprobante, porque el SRI solo acepta anulaciones desde su portal en línea.</p></details>
-                    <details><summary>¿Cuánto cuesta la facturación electrónica? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Hay cuatro planes anuales, y todos traen el control de inventario incluido: Inicio a $19 por año hasta 100 documentos y 25 productos, Negocio a $59 hasta 500 documentos y 250 productos, Profesional a $149 hasta 1.500 documentos y 1.500 productos, y Empresa a $399 hasta 4.000 documentos y 4.500 productos. Todos los planes tienen una vigencia de 12 meses.</p></details>
+                    <details><summary>¿Cuánto cuesta la facturación electrónica? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Hay cuatro planes anuales, y todos traen el control de inventario incluido: Inicio a $19 por año hasta 100 documentos y 25 productos, Negocio a $59 hasta 500 documentos y 250 productos, Profesional a $149 hasta 1.500 documentos y 1.500 productos, y Empresa a $399 hasta 4.000 documentos y 4.500 productos. De un plan a otro cambian también los establecimientos, los puntos de emisión y los usuarios: de 1 en Inicio a 5 establecimientos, 10 puntos de emisión y 10 usuarios en Empresa. Todos los planes tienen una vigencia de 12 meses.</p></details>
                     <details><summary>¿Los precios incluyen IVA? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Son precios finales: no se les suma IVA.</p></details>
+                    <details><summary>¿Qué plan necesito según cuántos documentos emito? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Cuenta los comprobantes que emites en un año: facturas, notas de crédito y débito, retenciones y guías de remisión suman al mismo cupo. En promedio, Inicio alcanza para unos 8 al mes; Negocio, para unos 41; Profesional, para 125, y Empresa, para unos 333. El cupo es del año, así que un mes de más ventas no es problema mientras no pases del total. Si no sabes cuántos emites, escríbenos y lo calculamos contigo.</p></details>
                     <details><summary>¿Qué pasa si llego al límite de documentos de mi plan? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Al llegar al tope, el sistema no te deja emitir más hasta que ampliemos tu cupo. Si ves que te vas a quedar corto, escríbenos y lo conversamos según cuántos documentos te falten para terminar tu año.</p></details>
+                    <details><summary>¿Puedo cambiar de plan? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. Escríbenos y lo cambiamos; los cupos del plan nuevo rigen desde ese momento. Si pasas a un plan más chico no se borra nada de lo que ya tienes: solo no puedes crear más de lo que permite el plan. Cómo queda el pago por los meses que te faltan lo conversamos en cada caso.</p></details>
                     <details><summary>¿El control de inventario está incluido? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. Cada plan trae el control de inventarios con su cupo de productos activos: 25, 250, 1.500 o 4.500. Llevas existencias por bodega, kardex, compras con costo promedio e informes, y si lo activas, cada factura autorizada por el SRI descuenta el stock sola. Si necesitas más de 4.500 productos, lo conversamos.</p></details>
                     <details><summary>¿Puedo usar mi propia firma electrónica? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí, es la que se usa: la firma no está incluida en los planes. Subes tú mismo el archivo .p12 con su contraseña en la pantalla de certificado de firma, y el sistema lee su fecha de caducidad: te avisa por correo 30 días antes de que venza y otra vez cuando faltan 7. Si prefieres, te ayudamos a configurarla.</p></details>
                     <details><summary>¿Puedo facturar desde el celular? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. El sistema funciona desde computadora, tablet o celular, sin necesidad de instalar programas.</p></details>
+                    <details><summary>¿Puedo usarlo en varias computadoras o con varios usuarios? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. Entras con tu usuario desde cualquier computadora, tablet o celular, y puedes tener la sesión abierta en varios a la vez. Si otras personas de tu negocio también lo usan, cada una tiene su propio usuario: 1 en el plan Inicio, 4 en Negocio, 6 en Profesional y 10 en Empresa.</p></details>
                     <details><summary>¿Pueden emitirse solas mis facturas mensuales? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. Si les cobras lo mismo a los mismos clientes cada mes, el sistema puede emitir esas facturas automáticamente el día que elijas. Se agrega sobre tu plan actual —no es un servicio aparte— y las facturas descuentan de tu mismo cupo. Escríbenos y lo coordinamos según cuántos clientes fijos tengas.</p></details>
                     <details><summary>¿En qué formatos obtengo los comprobantes? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Cada comprobante se genera en PDF y XML, con su clave de acceso, y puede enviarse automáticamente al correo de tu cliente.</p></details>
                     <details><summary>¿Puedo registrar las facturas de mis proveedores? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. Subes sus XML o el reporte del SRI en línea, el sistema comprueba cada factura con el SRI y la conviertes en compra de inventario o en gasto. Viene incluido en todos los planes: registrar cuenta hasta el mismo número de documentos del plan.</p></details>
                     <details><summary>¿Qué pasa con mis comprobantes si dejo el servicio? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Mientras tu plan esté vigente puedes descargar cada comprobante en XML y PDF. Si no renuevas, tu información se conserva 90 días más: en ese plazo puedes volver o pedirnos una copia. Igual te recomendamos guardar tus comprobantes por tu cuenta, porque conservarlos es una obligación tributaria del contribuyente.</p></details>
                     <details><summary>¿Respaldan mi información? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. Cada noche se hace una copia de seguridad cifrada de tu información y de tus comprobantes autorizados, y se guarda fuera del servidor donde trabaja el sistema.</p></details>
+                    <details><summary>¿Cómo lo contrato? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Escríbenos por WhatsApp y cuéntanos qué vendes y cómo facturas hoy. Te ayudamos a elegir el plan, creamos la cuenta de tu empresa y la configuramos contigo: subes tu firma electrónica, cargas tus productos y emites tu primera factura con nuestra ayuda. No hay formularios que llenar ni nada que instalar.</p></details>
+                    <details><summary>¿Qué diferencia a SysDevUp de otros sistemas de facturación? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Lo que puedes comprobar en esta página: el control de inventario viene incluido en todos los planes; los precios son anuales y finales, desde $19; las facturas de tus proveedores se comprueban con el SRI antes de registrarlas, y cuando lo necesites le sumas contabilidad, un consultorio o un servicio técnico en el mismo sistema, ya conectados. Y detrás hay personas que te atienden por WhatsApp, también después de empezar.</p></details>
                     <details><summary>¿Cómo me atienden si tengo una duda o un problema? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Por WhatsApp, y te responde una persona. Te acompañamos también después de empezar: con la firma, con la configuración y con las dudas del día a día. En los planes Negocio y superiores tu consulta tiene prioridad.</p></details>
                 </div>
             </div>
@@ -659,6 +744,7 @@
                 <h2 id="titulo-cierre">¿Empezamos con tu facturación?</h2>
                 <p>Cuéntanos cómo facturas hoy y te ayudamos a elegir el plan y a dejarlo listo.</p>
                 <a class="boton boton-claro" href="https://wa.me/+593999823447?text=Hola, quiero información sobre facturación electrónica. Vengo de la página web." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.1 4 4.1-1.07A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.2 15.03l-.28-.17-2.44.64.65-2.38-.18-.29A8.1 8.1 0 0 1 12.04 3.8zm-3.2 3.6c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.7 2.7 4.19 3.68 2.07.82 2.5.66 2.95.62.45-.04 1.44-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.69-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.47-.4-.41-.55-.41z"/></svg> Escríbenos por WhatsApp</a>
+                <p class="cierre-alterna"><a class="enlace-flecha" href="https://wa.me/+593999823447?text=Hola, quiero ver una demostración de facturación electrónica por videollamada. Vengo de la página web." target="_blank" rel="noopener noreferrer">Pide una demostración por videollamada <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
             </div>
         </section>
     </main>
