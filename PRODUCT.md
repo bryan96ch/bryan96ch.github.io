@@ -83,6 +83,8 @@ El sitio sirve para que el visitante entienda qué le sirve a él, vea el precio
 
   **Excepción decidida por el usuario el 2026-11-21:** la política de privacidad identifica al responsable del tratamiento con su nombre y su RUC, como pide la ley de protección de datos.
 
+  **SysDevUp no es un nombre comercial registrado** (decidido el 2026-12-01): el usuario solo tiene su RUC. El sitio no dice en ninguna parte que SysDevUp sea un nombre comercial; la política de privacidad da el nombre y el RUC, y con eso basta.
+
 ## Brand Commitments
 
 - Nombre: SysDevUp, dominio sysdevup.com.
